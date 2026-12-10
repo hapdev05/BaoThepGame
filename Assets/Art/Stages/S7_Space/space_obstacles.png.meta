@@ -1,0 +1,1443 @@
+fileFormatVersion: 2
+guid: 8070369865aafdb499722ddaa1b9812e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9097412125548183914
+    second: space_obstacles_0
+  - first:
+      213: 1938730738897503395
+    second: space_obstacles_1
+  - first:
+      213: 4306256668881581460
+    second: space_obstacles_2
+  - first:
+      213: 6242636913695729896
+    second: space_obstacles_3
+  - first:
+      213: -648835648345041140
+    second: space_obstacles_4
+  - first:
+      213: 2781834202280169211
+    second: space_obstacles_5
+  - first:
+      213: -1891991840566551989
+    second: space_obstacles_6
+  - first:
+      213: 4349903341160592935
+    second: space_obstacles_7
+  - first:
+      213: 4184296864628803423
+    second: space_obstacles_8
+  - first:
+      213: -5584693373488767774
+    second: space_obstacles_9
+  - first:
+      213: -5827464462907076623
+    second: space_obstacles_10
+  - first:
+      213: -2128704515514966774
+    second: space_obstacles_11
+  - first:
+      213: 7273247543997397312
+    second: space_obstacles_12
+  - first:
+      213: -372941527191208664
+    second: space_obstacles_13
+  - first:
+      213: -1408333186184150085
+    second: space_obstacles_14
+  - first:
+      213: 7258431432586721553
+    second: space_obstacles_15
+  - first:
+      213: 710695043908955963
+    second: space_obstacles_16
+  - first:
+      213: -3388895140980676075
+    second: space_obstacles_17
+  - first:
+      213: 3943082543562766217
+    second: space_obstacles_18
+  - first:
+      213: 971832741492733497
+    second: space_obstacles_19
+  - first:
+      213: 5174930500964798913
+    second: space_obstacles_20
+  - first:
+      213: 2012293542050411038
+    second: space_obstacles_21
+  - first:
+      213: 480272151250966070
+    second: space_obstacles_22
+  - first:
+      213: 6676775364386937370
+    second: space_obstacles_23
+  - first:
+      213: 4604565811034001059
+    second: space_obstacles_24
+  - first:
+      213: -4342684709733975357
+    second: space_obstacles_25
+  - first:
+      213: 69291970919358802
+    second: space_obstacles_26
+  - first:
+      213: 3064992239489586522
+    second: space_obstacles_27
+  - first:
+      213: 8547653188181896128
+    second: space_obstacles_28
+  - first:
+      213: 4236040259734297985
+    second: space_obstacles_29
+  - first:
+      213: -1786557404770023276
+    second: space_obstacles_30
+  - first:
+      213: -2642783771343545376
+    second: space_obstacles_31
+  - first:
+      213: -7035525569733848195
+    second: space_obstacles_32
+  - first:
+      213: -5051276507560172733
+    second: space_obstacles_33
+  - first:
+      213: 5085934310115234807
+    second: space_obstacles_34
+  - first:
+      213: 5587910229234469625
+    second: space_obstacles_35
+  - first:
+      213: 8892840200532795931
+    second: space_obstacles_36
+  - first:
+      213: -5501129794727972395
+    second: space_obstacles_37
+  - first:
+      213: 1543484371575296749
+    second: space_obstacles_38
+  - first:
+      213: 8658138753000208603
+    second: space_obstacles_39
+  - first:
+      213: -3843765076317626927
+    second: space_obstacles_40
+  - first:
+      213: 1174515278293715865
+    second: space_obstacles_41
+  - first:
+      213: -6265632473969583984
+    second: space_obstacles_42
+  - first:
+      213: -2842331824606211953
+    second: space_obstacles_43
+  - first:
+      213: -2769635050676183111
+    second: space_obstacles_44
+  - first:
+      213: -3220477875759528184
+    second: space_obstacles_45
+  - first:
+      213: 4655206643769676999
+    second: space_obstacles_46
+  - first:
+      213: 5494023953420463371
+    second: space_obstacles_47
+  - first:
+      213: 5779587698775237169
+    second: space_obstacles_48
+  - first:
+      213: 1340284326985910167
+    second: space_obstacles_49
+  - first:
+      213: -8081622085216109941
+    second: space_obstacles_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: space_obstacles_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 212
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e7e593fdf7fb180800000000000000
+      internalID: -9097412125548183914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_1
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 211
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4cd1fc551c7ea10800000000000000
+      internalID: 1938730738897503395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_2
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 211
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495f754ff95e2cb30800000000000000
+      internalID: 4306256668881581460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_3
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 174
+        width: 29
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e82396b23d42a650800000000000000
+      internalID: 6242636913695729896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_4
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 215
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0798ce5a6fdef6f0800000000000000
+      internalID: -648835648345041140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_5
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 211
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe01fad77f0b9620800000000000000
+      internalID: 2781834202280169211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_6
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 211
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ad719f17b4eb5e0800000000000000
+      internalID: -1891991840566551989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_7
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 210
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7267921ca06fd5c30800000000000000
+      internalID: 4349903341160592935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_8
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 212
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f570bfa34db911a30800000000000000
+      internalID: 4184296864628803423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_9
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 210
+        width: 66
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec59bd37fe2f72b0800000000000000
+      internalID: -5584693373488767774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_10
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 175
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff063b32ffa02fa0800000000000000
+      internalID: -5827464462907076623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_11
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 175
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0dd5f085825572e0800000000000000
+      internalID: -2128704515514966774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_12
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 177
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049727f1b14cfe460800000000000000
+      internalID: 7273247543997397312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_13
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 175
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82db6cd28ab03daf0800000000000000
+      internalID: -372941527191208664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_14
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 151
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb38918cd68947ce0800000000000000
+      internalID: -1408333186184150085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_15
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 183
+        width: 40
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1197cdd5ee02bb460800000000000000
+      internalID: 7258431432586721553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_16
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 183
+        width: 29
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3fe2d38065ecd900800000000000000
+      internalID: 710695043908955963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_17
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 174
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51aaccc03d938f0d0800000000000000
+      internalID: -3388895140980676075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_18
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 175
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9873a199ea4a8b630800000000000000
+      internalID: 3943082543562766217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_19
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 139
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936b4c9bab4ac7d00800000000000000
+      internalID: 971832741492733497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_20
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 139
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c157576fdb01d740800000000000000
+      internalID: 5174930500964798913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_21
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 138
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e123abd905a1deb10800000000000000
+      internalID: 2012293542050411038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_22
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 137
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63693da1af44aa600800000000000000
+      internalID: 480272151250966070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_23
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 137
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1adc5f91dba8ac50800000000000000
+      internalID: 6676775364386937370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_24
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 136
+        width: 17
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae07978534b6ef30800000000000000
+      internalID: 4604565811034001059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_25
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 136
+        width: 73
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca39c8d34fabb3c0800000000000000
+      internalID: -4342684709733975357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_26
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 136
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2516f603eac26f000800000000000000
+      internalID: 69291970919358802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_27
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 132
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a551b1ae33a098a20800000000000000
+      internalID: 3064992239489586522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_28
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 100
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb21d8894d5f9670800000000000000
+      internalID: 8547653188181896128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_29
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 100
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d57b73c2079ca30800000000000000
+      internalID: 4236040259734297985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_30
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 106
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498c6d5818fd437e0800000000000000
+      internalID: -1786557404770023276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_31
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 96
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb96ea7922f25bd0800000000000000
+      internalID: -2642783771343545376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_32
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 96
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7316d725cacc5e90800000000000000
+      internalID: -7035525569733848195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_33
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 51
+        width: 71
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343a99877c246e9b0800000000000000
+      internalID: -5051276507560172733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_34
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 96
+        width: 12
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3d3610f4ed49640800000000000000
+      internalID: 5085934310115234807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_35
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 96
+        width: 11
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9faca4a5fbe3c8d40800000000000000
+      internalID: 5587910229234469625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_36
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 96
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12221dcb07b96b70800000000000000
+      internalID: 8892840200532795931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_37
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 115
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1fbe1199f08a3b0800000000000000
+      internalID: -5501129794727972395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_38
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 96
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2dc14bbde8b6510800000000000000
+      internalID: 1543484371575296749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_39
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 0
+        width: 33
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8fe94b253e72870800000000000000
+      internalID: 8658138753000208603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_40
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 79
+        width: 33
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd190a370438aac0800000000000000
+      internalID: -3843765076317626927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_41
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 0
+        width: 35
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b47f93c67bc4010800000000000000
+      internalID: 1174515278293715865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_42
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 0
+        width: 72
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09814ef26700c09a0800000000000000
+      internalID: -6265632473969583984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_43
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 51
+        width: 35
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f801f8cc3420e88d0800000000000000
+      internalID: -2842331824606211953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_44
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 51
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf99f678974099d0800000000000000
+      internalID: -2769635050676183111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_45
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 51
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80749505f609e43d0800000000000000
+      internalID: -3220477875759528184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_46
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 0
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c41ee537cd9a9040800000000000000
+      internalID: 4655206643769676999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_47
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 8
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d2d135da1be3c40800000000000000
+      internalID: 5494023953420463371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_48
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 8
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13227b5f368353050800000000000000
+      internalID: 5779587698775237169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_49
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 7
+        width: 71
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797c4088e75a99210800000000000000
+      internalID: 1340284326985910167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_obstacles_50
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 7
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8afdb1288f48df80800000000000000
+      internalID: -8081622085216109941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      space_obstacles_0: -9097412125548183914
+      space_obstacles_1: 1938730738897503395
+      space_obstacles_10: -5827464462907076623
+      space_obstacles_11: -2128704515514966774
+      space_obstacles_12: 7273247543997397312
+      space_obstacles_13: -372941527191208664
+      space_obstacles_14: -1408333186184150085
+      space_obstacles_15: 7258431432586721553
+      space_obstacles_16: 710695043908955963
+      space_obstacles_17: -3388895140980676075
+      space_obstacles_18: 3943082543562766217
+      space_obstacles_19: 971832741492733497
+      space_obstacles_2: 4306256668881581460
+      space_obstacles_20: 5174930500964798913
+      space_obstacles_21: 2012293542050411038
+      space_obstacles_22: 480272151250966070
+      space_obstacles_23: 6676775364386937370
+      space_obstacles_24: 4604565811034001059
+      space_obstacles_25: -4342684709733975357
+      space_obstacles_26: 69291970919358802
+      space_obstacles_27: 3064992239489586522
+      space_obstacles_28: 8547653188181896128
+      space_obstacles_29: 4236040259734297985
+      space_obstacles_3: 6242636913695729896
+      space_obstacles_30: -1786557404770023276
+      space_obstacles_31: -2642783771343545376
+      space_obstacles_32: -7035525569733848195
+      space_obstacles_33: -5051276507560172733
+      space_obstacles_34: 5085934310115234807
+      space_obstacles_35: 5587910229234469625
+      space_obstacles_36: 8892840200532795931
+      space_obstacles_37: -5501129794727972395
+      space_obstacles_38: 1543484371575296749
+      space_obstacles_39: 8658138753000208603
+      space_obstacles_4: -648835648345041140
+      space_obstacles_40: -3843765076317626927
+      space_obstacles_41: 1174515278293715865
+      space_obstacles_42: -6265632473969583984
+      space_obstacles_43: -2842331824606211953
+      space_obstacles_44: -2769635050676183111
+      space_obstacles_45: -3220477875759528184
+      space_obstacles_46: 4655206643769676999
+      space_obstacles_47: 5494023953420463371
+      space_obstacles_48: 5779587698775237169
+      space_obstacles_49: 1340284326985910167
+      space_obstacles_5: 2781834202280169211
+      space_obstacles_50: -8081622085216109941
+      space_obstacles_6: -1891991840566551989
+      space_obstacles_7: 4349903341160592935
+      space_obstacles_8: 4184296864628803423
+      space_obstacles_9: -5584693373488767774
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

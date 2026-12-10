@@ -1,0 +1,1141 @@
+{
+  "ppu": 16,
+  "source_root": "D:\\download\\game-20261206T051122Z-1-001\\game",
+  "assets": [
+    {
+      "src": "Phi/assets/charactor/animation/idle.png",
+      "dst": "Player/hero_idle.png",
+      "mode": "hero",
+      "role": "hero",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 5.333,
+      "confidence": 1.0,
+      "size": [
+        240,
+        48
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": [
+        "va dau ✦ khung 5: 1074 px",
+        "xoa mang xam sot: 309 px"
+      ],
+      "frames": 5
+    },
+    {
+      "src": "Player/run.png",
+      "dst": "Player/hero_run.png",
+      "mode": "hero_strip",
+      "role": "hero",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 19.8,
+      "confidence": 1.0,
+      "size": [
+        384,
+        64
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": [
+        "tach nen trang: 3371151 px"
+      ],
+      "frames": 6
+    },
+    {
+      "src": "Player/Jump Spin.png",
+      "dst": "Player/hero_jump.png",
+      "mode": "hero_strip",
+      "role": "hero",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 19.8,
+      "confidence": 1.0,
+      "size": [
+        384,
+        64
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": [
+        "tach nen trang: 3466110 px"
+      ],
+      "frames": 6
+    },
+    {
+      "src": "Player/cúi bắn.png",
+      "dst": "Player/hero_crouch_shoot.png",
+      "mode": "hero_strip",
+      "role": "hero",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 19.8,
+      "confidence": 1.0,
+      "size": [
+        384,
+        64
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": [
+        "xoa dau ✦ goc duoi phai: 887 px",
+        "xoa 2 pixel bui"
+      ],
+      "frames": 6
+    },
+    {
+      "src": "Player/45.png",
+      "dst": "Player/hero_aim_45.png",
+      "mode": "hero_strip",
+      "role": "hero",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 19.8,
+      "confidence": 1.0,
+      "size": [
+        384,
+        64
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": [
+        "xoa dau ✦ goc duoi phai: 906 px",
+        "xoa 2 pixel bui"
+      ],
+      "frames": 6
+    },
+    {
+      "src": "Player/90.png",
+      "dst": "Player/hero_aim_90.png",
+      "mode": "hero_strip",
+      "role": "hero",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 19.8,
+      "confidence": 1.0,
+      "size": [
+        384,
+        64
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": [
+        "xoa dau ✦ goc duoi phai: 877 px",
+        "xoa 2 pixel bui"
+      ],
+      "frames": 6
+    },
+    {
+      "src": "Player/270.png",
+      "dst": "Player/hero_aim_270.png",
+      "mode": "hero_strip",
+      "role": "hero",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 19.8,
+      "confidence": 1.0,
+      "size": [
+        384,
+        64
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": [
+        "xoa dau ✦ goc duoi phai: 882 px",
+        "xoa 2 pixel bui"
+      ],
+      "frames": 6
+    },
+    {
+      "src": "Player/cúi bắn.png",
+      "dst": "Player/hero_stand_shoot.png",
+      "mode": "hero_compose",
+      "role": "hero",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 1.0,
+      "confidence": 1.0,
+      "size": [
+        384,
+        64
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": [
+        "ghep: than tren Player/hero_crouch_shoot.png (eo hang 43, nang 10px) + chan Player/hero_aim_45.png khung 1"
+      ],
+      "frames": 6
+    },
+    {
+      "src": "Minh/asset/player.png",
+      "dst": "Enemies/soldier_armor.png",
+      "mode": "alpha",
+      "role": "enemy",
+      "target_h": 42,
+      "native": null,
+      "exact": false,
+      "period": 2.5,
+      "confidence": 99.0,
+      "size": [
+        994,
+        275
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": [
+        "chieu cao hinh nguon 98px, muc tieu 42px",
+        "chu ky 2.35 < 2.5 -> giu 2.5 (anh nguon nho hon thang chuan)"
+      ]
+    },
+    {
+      "src": "Duy/asset/Map3/Mob3.png",
+      "dst": "Enemies/soldier_parka.png",
+      "mode": "checker",
+      "role": "enemy",
+      "target_h": 46,
+      "native": 6.49,
+      "exact": false,
+      "period": 12.98,
+      "confidence": 99.0,
+      "size": [
+        234,
+        104
+      ],
+      "ppu": 16,
+      "checker_levels": [
+        108.0,
+        144.4
+      ],
+      "erase_native": [
+        [
+          1,
+          74,
+          233,
+          103
+        ]
+      ],
+      "notes": [
+        "go dau ✦ (do duc 0.50, theo vien 99%)",
+        "ca-ro 108/144, o 103px, go ca-ro vung trong mo 440px",
+        "chieu cao hinh nguon 590px, muc tieu 46px",
+        "luoi goc 6.49px x2",
+        "xoa vien xam mong 122px",
+        "boc 58px mep mau ca-ro",
+        "xoa 10 pixel bui"
+      ]
+    },
+    {
+      "src": "Duy/asset/Map4/Boss+Mob.png",
+      "dst": "Enemies/ruins_golem_and_mobs.png",
+      "mode": "checker",
+      "role": "boss",
+      "target_h": 120,
+      "native": 3.0,
+      "exact": false,
+      "period": 3.0,
+      "confidence": 99.0,
+      "size": [
+        877,
+        486
+      ],
+      "ppu": 16,
+      "checker_levels": [
+        66.9,
+        103.6
+      ],
+      "erase_native": [
+        [
+          265,
+          1,
+          614,
+          38
+        ],
+        [
+          1,
+          234,
+          876,
+          257
+        ],
+        [
+          1,
+          270,
+          876,
+          300
+        ],
+        [
+          1,
+          387,
+          658,
+          414
+        ],
+        [
+          1,
+          452,
+          876,
+          485
+        ]
+      ],
+      "notes": [
+        "go dau ✦ (do duc 0.50, theo vien 100%)",
+        "ca-ro 67/104, o 46px, go ca-ro vung trong mo 1556px",
+        "chieu cao hinh nguon 324px, muc tieu 120px",
+        "luoi goc 3.0px x1",
+        "xoa dau watermark goc tai 838,432",
+        "xoa dau watermark goc tai 822,446",
+        "xoa dau watermark goc tai 845,446",
+        "xoa dau watermark goc tai 846,447",
+        "xoa vien xam mong 2419px",
+        "boc 4337px mep mau ca-ro",
+        "xoa 68 dai ca-ro hep (597px)",
+        "boc 275px mep mau ca-ro",
+        "xoa 2 dao xam ca-ro (2px)",
+        "thay 16px vach phan cach",
+        "xoa 2 pixel bui"
+      ]
+    },
+    {
+      "src": "Duy/asset/Map3/Boss3.png",
+      "dst": "Bosses/ice_tank.png",
+      "mode": "checker",
+      "role": "boss",
+      "target_h": 96,
+      "native": 4.55,
+      "exact": false,
+      "period": 9.1,
+      "confidence": 99.0,
+      "size": [
+        455,
+        111
+      ],
+      "ppu": 16,
+      "checker_levels": [
+        108.5,
+        148.8
+      ],
+      "erase_native": [
+        [
+          1,
+          102,
+          454,
+          110
+        ]
+      ],
+      "notes": [
+        "go dau ✦ (do duc 0.50, theo vien 99%)",
+        "ca-ro 109/149, o 97px, go ca-ro vung trong mo 3px",
+        "chieu cao hinh nguon 820px, muc tieu 96px",
+        "luoi goc 4.55px x2",
+        "xoa vien xam mong 254px",
+        "boc 553px mep mau ca-ro",
+        "xoa 13 dai ca-ro hep (81px)",
+        "xoa 1 dao xam ca-ro (2px)",
+        "xoa 17 pixel bui"
+      ]
+    },
+    {
+      "src": "Giang/Boss/Boss map 1.png",
+      "dst": "Bosses/lava_golem.png",
+      "mode": "alpha",
+      "role": "boss",
+      "target_h": 96,
+      "native": null,
+      "exact": false,
+      "period": 2.5,
+      "confidence": 99.0,
+      "size": [
+        821,
+        304
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": [
+        "chieu cao hinh nguon 202px, muc tieu 96px",
+        "chu ky 2.10 < 2.5 -> giu 2.5 (anh nguon nho hon thang chuan)",
+        "xoa dau watermark goc tai 775,251",
+        "xoa 9 pixel bui"
+      ]
+    },
+    {
+      "src": "Giang/Boss/Boss map 2.png",
+      "dst": "Bosses/ice_king.png",
+      "mode": "alpha",
+      "role": "boss",
+      "target_h": 96,
+      "native": null,
+      "exact": false,
+      "period": 2.5,
+      "confidence": 99.0,
+      "size": [
+        577,
+        402
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": [
+        "chieu cao hinh nguon 148px, muc tieu 96px",
+        "chu ky 1.54 < 2.5 -> giu 2.5 (anh nguon nho hon thang chuan)",
+        "xoa dau watermark goc tai 539,336",
+        "xoa 15 pixel bui"
+      ]
+    },
+    {
+      "src": "Đat/Map+Boss/Boss/Robo_AI.png",
+      "dst": "Bosses/robo_ai.png",
+      "mode": "checker",
+      "role": "boss",
+      "target_h": 96,
+      "native": null,
+      "exact": false,
+      "period": 7.125,
+      "confidence": 99.0,
+      "size": [
+        600,
+        148
+      ],
+      "ppu": 16,
+      "checker_levels": [
+        61.2,
+        120.8
+      ],
+      "erase_native": [],
+      "notes": [
+        "go dau ✦ (do duc 0.50, theo vien 99%)",
+        "ca-ro 61/121, o 26px, go ca-ro vung trong mo 1938px",
+        "chieu cao hinh nguon 684px, muc tieu 96px",
+        "xoa dau watermark goc tai 548,121",
+        "xoa dau watermark goc tai 581,129",
+        "xoa dau watermark goc tai 578,130",
+        "xoa dau watermark goc tai 588,130",
+        "xoa dau watermark goc tai 589,131",
+        "xoa dau watermark goc tai 559,133",
+        "xoa dau watermark goc tai 592,133",
+        "xoa dau watermark goc tai 587,134",
+        "xoa vien xam mong 1358px",
+        "boc 450px mep mau ca-ro",
+        "xoa 10 dai ca-ro hep (62px)",
+        "xoa 3 pixel ca-ro sot",
+        "xoa 1 dao xam ca-ro (2px)",
+        "thay 13px vach phan cach",
+        "xoa 2 pixel bui"
+      ]
+    },
+    {
+      "src": "Đat/Map+Boss/Boss/UFO.png",
+      "dst": "Bosses/ufo.png",
+      "mode": "checker",
+      "role": "boss",
+      "target_h": 66,
+      "native": null,
+      "exact": false,
+      "period": 5.152,
+      "confidence": 99.0,
+      "size": [
+        554,
+        305
+      ],
+      "ppu": 16,
+      "checker_levels": [
+        111.8,
+        180.8
+      ],
+      "erase_native": [],
+      "notes": [
+        "go dau ✦ (do duc 0.50, theo vien 88%)",
+        "ca-ro 112/181, o 23px, go ca-ro vung trong mo 5395px",
+        "chieu cao hinh nguon 340px, muc tieu 66px",
+        "xoa dau watermark goc tai 533,277",
+        "xoa vien xam mong 1267px",
+        "boc 791px mep mau ca-ro",
+        "xoa 12 dai ca-ro hep (22px)",
+        "xoa 4 pixel ca-ro sot",
+        "xoa 2 dao xam ca-ro (2px)",
+        "xoa 9 pixel bui"
+      ]
+    },
+    {
+      "src": "Phi/assets/charactor/map/map1.png",
+      "dst": "Stages/S1_Jungle/jungle_tiles.png",
+      "mode": "checker",
+      "role": "tiles",
+      "target_h": null,
+      "native": 5.73,
+      "exact": false,
+      "period": 5.73,
+      "confidence": 99.0,
+      "size": [
+        474,
+        261
+      ],
+      "ppu": 16,
+      "checker_levels": [
+        126.1,
+        189.1
+      ],
+      "erase_native": [
+        [
+          1,
+          1,
+          473,
+          40
+        ],
+        [
+          1,
+          95,
+          473,
+          105
+        ],
+        [
+          1,
+          169,
+          473,
+          181
+        ],
+        [
+          1,
+          244,
+          473,
+          260
+        ]
+      ],
+      "notes": [
+        "go dau ✦ (do duc 0.50, theo vien 97%)",
+        "vung bao ve 2061,703-2334,979: giu 35503px",
+        "vung bao ve 2377,703-2656,979: giu 45772px",
+        "vung bao ve 2061,1115-2334,1414: giu 36874px",
+        "ca-ro 126/189, o 138px, go ca-ro vung trong mo 527px",
+        "luoi goc 5.73px x1",
+        "xoa vien xam mong 96px",
+        "boc 1269px mep mau ca-ro",
+        "xoa 8 dai ca-ro hep (119px)",
+        "boc 73px mep mau ca-ro"
+      ]
+    },
+    {
+      "src": "Minh/asset/map1/tileset.png",
+      "dst": "Stages/S2_Neon/neon_tiles.png",
+      "mode": "alpha",
+      "role": "tiles",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 2.531,
+      "confidence": 99.0,
+      "size": [
+        504,
+        336
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": [
+        "xoa dau watermark goc tai 475,282"
+      ]
+    },
+    {
+      "src": "Minh/asset/map1/backgrounds/Nền 01 – Thành phố xa..png",
+      "dst": "Stages/S2_Neon/bg_far.png",
+      "mode": "opaque",
+      "role": "background",
+      "target_h": null,
+      "native": null,
+      "exact": true,
+      "period": 3.0,
+      "confidence": 99.0,
+      "size": [
+        160,
+        107
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": []
+    },
+    {
+      "src": "Minh/asset/map1/backgrounds/Nền 02 – Tòa nhà trung cảnh..png",
+      "dst": "Stages/S2_Neon/bg_mid.png",
+      "mode": "alpha",
+      "role": "background",
+      "target_h": null,
+      "native": null,
+      "exact": true,
+      "period": 3.0,
+      "confidence": 99.0,
+      "size": [
+        160,
+        107
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": []
+    },
+    {
+      "src": "Minh/asset/map1/backgrounds/Nền 03 – Đường phố neon.png",
+      "dst": "Stages/S2_Neon/bg_near.png",
+      "mode": "alpha",
+      "role": "background",
+      "target_h": null,
+      "native": null,
+      "exact": true,
+      "period": 3.0,
+      "confidence": 99.0,
+      "size": [
+        160,
+        107
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": []
+    },
+    {
+      "src": "Giang/Map 2/Chướng ngại vật  pixel art.png",
+      "dst": "Stages/S3_IceMountain/ice_obstacles.png",
+      "mode": "alpha",
+      "role": "props",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 4.5,
+      "confidence": 99.0,
+      "size": [
+        383,
+        245
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": []
+    },
+    {
+      "src": "Giang/Map 2/Vật trang trí.png",
+      "dst": "Stages/S3_IceMountain/ice_decor.png",
+      "mode": "alpha",
+      "role": "props",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 4.5,
+      "confidence": 99.0,
+      "size": [
+        370,
+        248
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": [
+        "xoa 1 pixel bui"
+      ]
+    },
+    {
+      "src": "Duy/asset/Map3/Map3_paletools.png",
+      "dst": "Stages/S4_IceBase/icebase_tiles.png",
+      "mode": "checker",
+      "role": "tiles",
+      "target_h": null,
+      "native": 5.73,
+      "exact": false,
+      "period": 5.73,
+      "confidence": 99.0,
+      "size": [
+        474,
+        263
+      ],
+      "ppu": 16,
+      "checker_levels": [
+        126.8,
+        183.7
+      ],
+      "erase_native": [
+        [
+          1,
+          1,
+          473,
+          38
+        ],
+        [
+          1,
+          97,
+          473,
+          110
+        ],
+        [
+          1,
+          170,
+          473,
+          182
+        ],
+        [
+          1,
+          246,
+          473,
+          262
+        ]
+      ],
+      "notes": [
+        "go dau ✦ (do duc 0.50, theo vien 98%)",
+        "ca-ro 127/184, o 138px, go ca-ro vung trong mo 0px",
+        "luoi goc 5.73px x1",
+        "xoa vien xam mong 942px",
+        "boc 1381px mep mau ca-ro",
+        "xoa 23 dai ca-ro hep (332px)",
+        "boc 80px mep mau ca-ro",
+        "xoa 6 pixel ca-ro sot",
+        "xoa 2 dao xam ca-ro (2px)",
+        "thay 148px vach phan cach"
+      ]
+    },
+    {
+      "src": "Duy/asset/Map4/Map4.1_paletools.png",
+      "dst": "Stages/S5_Ruins/ruins_tiles_a.png",
+      "mode": "checker",
+      "role": "tiles",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 5.0,
+      "confidence": 99.0,
+      "size": [
+        524,
+        329
+      ],
+      "ppu": 16,
+      "checker_levels": [
+        86.0,
+        140.9
+      ],
+      "erase_native": [],
+      "notes": [
+        "go dau ✦ (do duc 0.50, theo vien 86%)",
+        "ca-ro 86/141, o 42px, go ca-ro vung trong mo 693px",
+        "xoa dau watermark goc tai 490,266",
+        "xoa dau watermark goc tai 471,292",
+        "xoa dau watermark goc tai 471,305",
+        "xoa vien xam mong 3464px",
+        "boc 5501px mep mau ca-ro",
+        "xoa 35 dai ca-ro hep (186px)",
+        "boc 13px mep mau ca-ro",
+        "xoa 5 dao xam ca-ro (6px)",
+        "thay 95px vach phan cach"
+      ]
+    },
+    {
+      "src": "Duy/asset/Map4/Map4.2_paletools.png",
+      "dst": "Stages/S5_Ruins/ruins_tiles_b.png",
+      "mode": "checker",
+      "role": "tiles",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 5.0,
+      "confidence": 99.0,
+      "size": [
+        487,
+        361
+      ],
+      "ppu": 16,
+      "checker_levels": [
+        72.7,
+        102.4
+      ],
+      "erase_native": [],
+      "notes": [
+        "go dau ✦ (do duc 0.49, theo vien 96%)",
+        "ca-ro 73/102, o 60px, go ca-ro vung trong mo 0px",
+        "xoa vien xam mong 2325px",
+        "boc 3824px mep mau ca-ro",
+        "xoa 63 dai ca-ro hep (394px)",
+        "boc 518px mep mau ca-ro",
+        "xoa 2 dao xam ca-ro (4px)",
+        "thay 83px vach phan cach"
+      ]
+    },
+    {
+      "src": "Đat/Map+Boss/Map/Map_2/dia_hinh.png",
+      "dst": "Stages/S6_Mars/mars_terrain.png",
+      "mode": "checker",
+      "role": "tiles",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 5.312,
+      "confidence": 99.0,
+      "size": [
+        476,
+        368
+      ],
+      "ppu": 16,
+      "checker_levels": [
+        177.5,
+        211.9
+      ],
+      "erase_native": [],
+      "notes": [
+        "go dau ✦ (do duc 0.50, theo vien 99%)",
+        "ca-ro 178/212, o 30px, go ca-ro vung trong mo 580px",
+        "xoa vien xam mong 3092px",
+        "boc 1080px mep mau ca-ro",
+        "xoa 2 dai ca-ro hep (9px)",
+        "thay 414px vach phan cach",
+        "xoa 2 pixel bui"
+      ]
+    },
+    {
+      "src": "Đat/Map+Boss/Map/Map_2/Căn Cứ Quân Sự & Bệ Nhảy.png",
+      "dst": "Stages/S6_Mars/mars_base.png",
+      "mode": "checker",
+      "role": "tiles",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 5.312,
+      "confidence": 99.0,
+      "size": [
+        490,
+        372
+      ],
+      "ppu": 16,
+      "checker_levels": [
+        117.6,
+        166.5
+      ],
+      "erase_native": [],
+      "notes": [
+        "go dau ✦ (do duc 0.50, theo vien 99%)",
+        "ca-ro 118/166, o 30px, go ca-ro vung trong mo 4440px",
+        "xoa dau watermark goc tai 484,301",
+        "xoa dau watermark goc tai 444,306",
+        "xoa dau watermark goc tai 465,307",
+        "xoa dau watermark goc tai 478,307",
+        "xoa dau watermark goc tai 465,313",
+        "xoa dau watermark goc tai 484,349",
+        "xoa vien xam mong 3848px",
+        "boc 4813px mep mau ca-ro",
+        "xoa 87 dai ca-ro hep (405px)",
+        "xoa 3 dao xam ca-ro (3px)",
+        "thay 199px vach phan cach",
+        "xoa 46 pixel bui"
+      ]
+    },
+    {
+      "src": "Đat/Map+Boss/Map/Map_2/(Trang Trí & Bầu Trời).png",
+      "dst": "Stages/S6_Mars/mars_sky_decor.png",
+      "mode": "checker",
+      "role": "tiles",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 5.312,
+      "confidence": 99.0,
+      "size": [
+        481,
+        365
+      ],
+      "ppu": 16,
+      "checker_levels": [
+        185.6,
+        221.2
+      ],
+      "erase_native": [],
+      "notes": [
+        "go dau ✦ (do duc 0.50, theo vien 100%)",
+        "ca-ro 186/221, o 29px, go ca-ro vung trong mo 1139px",
+        "xoa dau watermark goc tai 458,332",
+        "xoa dau watermark goc tai 463,339",
+        "xoa dau watermark goc tai 451,340",
+        "xoa dau watermark goc tai 468,340",
+        "xoa vien xam mong 3929px",
+        "boc 2406px mep mau ca-ro",
+        "xoa 8 dai ca-ro hep (29px)",
+        "thay 59px vach phan cach"
+      ]
+    },
+    {
+      "src": "Đat/Map+Boss/Map/Map_2/Mối Nguy Hiểm & Sinh Vật.png",
+      "dst": "Stages/S6_Mars/mars_hazards.png",
+      "mode": "checker",
+      "role": "tiles",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 5.312,
+      "confidence": 99.0,
+      "size": [
+        488,
+        357
+      ],
+      "ppu": 16,
+      "checker_levels": [
+        163.8,
+        210.8
+      ],
+      "erase_native": [],
+      "notes": [
+        "go dau ✦ (do duc 0.49, theo ca-ro)",
+        "ca-ro 164/211, o 20px, go ca-ro vung trong mo 673px",
+        "xoa dau watermark goc tai 465,327",
+        "xoa dau watermark goc tai 467,327",
+        "xoa dau watermark goc tai 463,328",
+        "xoa dau watermark goc tai 469,328",
+        "xoa dau watermark goc tai 455,330",
+        "xoa dau watermark goc tai 464,340",
+        "xoa vien xam mong 2875px",
+        "boc 2231px mep mau ca-ro",
+        "xoa 1 dai ca-ro hep (17px)",
+        "xoa 3 dao xam ca-ro (5px)",
+        "xoa 4 pixel bui"
+      ]
+    },
+    {
+      "src": "Giang/Map 1/Địa hình.png",
+      "dst": "Stages/S6_Mars/lava_terrain.png",
+      "mode": "alpha",
+      "role": "tiles",
+      "target_h": null,
+      "native": null,
+      "exact": true,
+      "period": 4.0,
+      "confidence": 99.0,
+      "size": [
+        128,
+        48
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": []
+    },
+    {
+      "src": "Giang/Map 1/Căn cứ.png",
+      "dst": "Stages/S6_Mars/lava_base.png",
+      "mode": "alpha",
+      "role": "tiles",
+      "target_h": null,
+      "native": null,
+      "exact": true,
+      "period": 4.0,
+      "confidence": 99.0,
+      "size": [
+        128,
+        48
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": []
+    },
+    {
+      "src": "Giang/Map 1/Chướng ngại vật.png",
+      "dst": "Stages/S6_Mars/lava_obstacles.png",
+      "mode": "alpha",
+      "role": "tiles",
+      "target_h": null,
+      "native": null,
+      "exact": true,
+      "period": 4.0,
+      "confidence": 99.0,
+      "size": [
+        128,
+        48
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": []
+    },
+    {
+      "src": "Giang/Map 1/Trang trí.png",
+      "dst": "Stages/S6_Mars/lava_decor.png",
+      "mode": "alpha",
+      "role": "tiles",
+      "target_h": null,
+      "native": null,
+      "exact": true,
+      "period": 4.0,
+      "confidence": 99.0,
+      "size": [
+        96,
+        32
+      ],
+      "ppu": 16,
+      "checker_levels": null,
+      "erase_native": [],
+      "notes": []
+    },
+    {
+      "src": "Đat/Map+Boss/Map/Map_1/map1_san_thep_16x16.png",
+      "dst": "Stages/S7_Space/space_floor.png",
+      "mode": "checker",
+      "role": "tiles",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 6.875,
+      "confidence": 99.0,
+      "size": [
+        383,
+        248
+      ],
+      "ppu": 16,
+      "checker_levels": [
+        92.6,
+        122.4
+      ],
+      "erase_native": [],
+      "notes": [
+        "go dau ✦ (do duc 0.76, theo vien 100%)",
+        "ca-ro 93/122, o 40px, go ca-ro vung trong mo 1428px",
+        "xoa dau watermark goc tai 364,224",
+        "xoa dau watermark goc tai 358,229",
+        "xoa dau watermark goc tai 369,229",
+        "xoa dau watermark goc tai 363,231",
+        "xoa vien xam mong 944px",
+        "boc 1348px mep mau ca-ro",
+        "xoa 33 dai ca-ro hep (1299px)",
+        "xoa 3 pixel ca-ro sot",
+        "xoa 2 dao xam ca-ro (4px)",
+        "xoa 2 pixel bui"
+      ]
+    },
+    {
+      "src": "Đat/Map+Boss/Map/Map_1/map1_cau_nang_luong_16x16.png",
+      "dst": "Stages/S7_Space/space_bridge.png",
+      "mode": "checker",
+      "role": "tiles",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 6.875,
+      "confidence": 99.0,
+      "size": [
+        371,
+        245
+      ],
+      "ppu": 16,
+      "checker_levels": [
+        33.7,
+        86.6
+      ],
+      "erase_native": [],
+      "notes": [
+        "go dau ✦ (do duc 0.50, theo vien 100%)",
+        "ca-ro 34/87, o 34px, go ca-ro vung trong mo 2297px",
+        "xoa dau watermark goc tai 346,201",
+        "xoa dau watermark goc tai 362,201",
+        "xoa dau watermark goc tai 367,201",
+        "xoa dau watermark goc tai 338,205",
+        "xoa dau watermark goc tai 346,205",
+        "xoa dau watermark goc tai 362,205",
+        "xoa dau watermark goc tai 338,210",
+        "xoa dau watermark goc tai 339,214",
+        "xoa dau watermark goc tai 338,218",
+        "xoa dau watermark goc tai 347,219",
+        "xoa dau watermark goc tai 362,219",
+        "xoa dau watermark goc tai 338,224",
+        "xoa dau watermark goc tai 362,224",
+        "xoa dau watermark goc tai 339,228",
+        "xoa dau watermark goc tai 352,232",
+        "xoa dau watermark goc tai 338,234",
+        "xoa dau watermark goc tai 339,239",
+        "xoa vien xam mong 1706px",
+        "boc 840px mep mau ca-ro",
+        "xoa 12 dai ca-ro hep (82px)",
+        "xoa 1 dao xam ca-ro (1px)",
+        "xoa 316 pixel bui"
+      ]
+    },
+    {
+      "src": "Đat/Map+Boss/Map/Map_1/map1_he_thong_phong_thu_16x16.png",
+      "dst": "Stages/S7_Space/space_defense.png",
+      "mode": "checker",
+      "role": "tiles",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 6.875,
+      "confidence": 99.0,
+      "size": [
+        370,
+        244
+      ],
+      "ppu": 16,
+      "checker_levels": [
+        83.6,
+        115.1
+      ],
+      "erase_native": [],
+      "notes": [
+        "go dau ✦ (do duc 0.77, theo vien 100%)",
+        "ca-ro 84/115, o 42px, go ca-ro vung trong mo 1172px",
+        "xoa dau watermark goc tai 353,203",
+        "xoa dau watermark goc tai 353,219",
+        "xoa dau watermark goc tai 347,222",
+        "xoa dau watermark goc tai 356,223",
+        "xoa dau watermark goc tai 358,225",
+        "xoa dau watermark goc tai 335,236",
+        "xoa dau watermark goc tai 347,236",
+        "xoa vien xam mong 1222px",
+        "boc 929px mep mau ca-ro",
+        "xoa 23 dai ca-ro hep (271px)",
+        "thay 140px vach phan cach"
+      ]
+    },
+    {
+      "src": "Đat/Map+Boss/Map/Map_1/map1_vat_can_quan_su_16x16.png",
+      "dst": "Stages/S7_Space/space_obstacles.png",
+      "mode": "checker",
+      "role": "tiles",
+      "target_h": null,
+      "native": null,
+      "exact": false,
+      "period": 6.875,
+      "confidence": 99.0,
+      "size": [
+        371,
+        253
+      ],
+      "ppu": 16,
+      "checker_levels": [
+        91.8,
+        121.0
+      ],
+      "erase_native": [],
+      "notes": [
+        "go dau ✦ (do duc 0.76, theo vien 100%)",
+        "ca-ro 92/121, o 40px, go ca-ro vung trong mo 12539px",
+        "xoa vien xam mong 1203px",
+        "boc 1269px mep mau ca-ro",
+        "xoa 36 dai ca-ro hep (599px)"
+      ]
+    }
+  ],
+  "reference_only": [
+    "Phi/assets/charactor/map/map1(1).png",
+    "Minh/asset/map1/full map1.png",
+    "Giang/Map 1/Map_Full (1).png",
+    "Giang/Map 2/Mapfull.png",
+    "Đat/Map+Boss/Map/Map_1/map full__1.png",
+    "Đat/Map+Boss/Map/Map_2/Map Full _2.png"
+  ]
+}

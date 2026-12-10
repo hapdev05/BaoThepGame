@@ -1,0 +1,1885 @@
+fileFormatVersion: 2
+guid: d2e389183a0d7e043a746b854dfa7e58
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 577173017114067370
+    second: space_floor_0
+  - first:
+      213: -1460737985595816312
+    second: space_floor_1
+  - first:
+      213: -2339007908642741600
+    second: space_floor_2
+  - first:
+      213: -1191497904847982551
+    second: space_floor_3
+  - first:
+      213: -8810025870937149561
+    second: space_floor_4
+  - first:
+      213: 5665309260864372904
+    second: space_floor_5
+  - first:
+      213: 8938124999141527245
+    second: space_floor_6
+  - first:
+      213: 5523474462820978615
+    second: space_floor_7
+  - first:
+      213: 8694374667226803367
+    second: space_floor_8
+  - first:
+      213: -2872515687851117812
+    second: space_floor_9
+  - first:
+      213: -806780441661320982
+    second: space_floor_10
+  - first:
+      213: 4562546702446576462
+    second: space_floor_11
+  - first:
+      213: 2453417020073938035
+    second: space_floor_12
+  - first:
+      213: -1280035894858082615
+    second: space_floor_13
+  - first:
+      213: 3812923419880816276
+    second: space_floor_14
+  - first:
+      213: 8542635336751200170
+    second: space_floor_15
+  - first:
+      213: 6882726152991509545
+    second: space_floor_16
+  - first:
+      213: 7936524968658125872
+    second: space_floor_17
+  - first:
+      213: 5478322129878803016
+    second: space_floor_18
+  - first:
+      213: 7799757540529241991
+    second: space_floor_19
+  - first:
+      213: 7358394848779865375
+    second: space_floor_20
+  - first:
+      213: -4511622176201439559
+    second: space_floor_21
+  - first:
+      213: 555796480522734889
+    second: space_floor_22
+  - first:
+      213: -4965870690931099963
+    second: space_floor_23
+  - first:
+      213: 8907003100541291639
+    second: space_floor_24
+  - first:
+      213: 8796965863113819925
+    second: space_floor_25
+  - first:
+      213: -605637449317690205
+    second: space_floor_26
+  - first:
+      213: -6347094565319324814
+    second: space_floor_27
+  - first:
+      213: -7694921648820695204
+    second: space_floor_28
+  - first:
+      213: -287800800758488975
+    second: space_floor_29
+  - first:
+      213: -6859445119840052908
+    second: space_floor_30
+  - first:
+      213: -2645955538715394759
+    second: space_floor_31
+  - first:
+      213: -2751477224485884309
+    second: space_floor_32
+  - first:
+      213: -323975520682051300
+    second: space_floor_33
+  - first:
+      213: -7020674502681983679
+    second: space_floor_34
+  - first:
+      213: -2259749241398482780
+    second: space_floor_35
+  - first:
+      213: -9192045160220961188
+    second: space_floor_36
+  - first:
+      213: -3712427860366726594
+    second: space_floor_37
+  - first:
+      213: -1827232000941003032
+    second: space_floor_38
+  - first:
+      213: -5443415256002665030
+    second: space_floor_39
+  - first:
+      213: 8101456833619152689
+    second: space_floor_40
+  - first:
+      213: 1205230056439467492
+    second: space_floor_41
+  - first:
+      213: 1727334672891272930
+    second: space_floor_42
+  - first:
+      213: 7220416741660672432
+    second: space_floor_43
+  - first:
+      213: -7489298994364343315
+    second: space_floor_44
+  - first:
+      213: -4827977742394355151
+    second: space_floor_45
+  - first:
+      213: 5821430167917009039
+    second: space_floor_46
+  - first:
+      213: 72151805529420137
+    second: space_floor_47
+  - first:
+      213: -5345389398711472880
+    second: space_floor_48
+  - first:
+      213: -7305633077368962405
+    second: space_floor_49
+  - first:
+      213: -2827554165076729149
+    second: space_floor_50
+  - first:
+      213: 6742279180539261205
+    second: space_floor_51
+  - first:
+      213: 4111928539810850093
+    second: space_floor_52
+  - first:
+      213: 1607898187450128384
+    second: space_floor_53
+  - first:
+      213: -37637787556637159
+    second: space_floor_54
+  - first:
+      213: 1519483229247456628
+    second: space_floor_55
+  - first:
+      213: -1591675747318618050
+    second: space_floor_56
+  - first:
+      213: -2236659522028832241
+    second: space_floor_57
+  - first:
+      213: -5513426620856266612
+    second: space_floor_58
+  - first:
+      213: -2548643094386258333
+    second: space_floor_59
+  - first:
+      213: 4738702076860967641
+    second: space_floor_60
+  - first:
+      213: 3604531283973058006
+    second: space_floor_61
+  - first:
+      213: 2013266637797012776
+    second: space_floor_62
+  - first:
+      213: -7904945121724105462
+    second: space_floor_63
+  - first:
+      213: 6582666608218104793
+    second: space_floor_64
+  - first:
+      213: 4911872098070302805
+    second: space_floor_65
+  - first:
+      213: -343207459302987302
+    second: space_floor_66
+  - first:
+      213: 8623731526740875042
+    second: space_floor_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: space_floor_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 206
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa146031dc7820800800000000000000
+      internalID: 577173017114067370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_1
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 206
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88644aa9a8a6abbe0800000000000000
+      internalID: -1460737985595816312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_2
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 206
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2258e13bc2a8fd0800000000000000
+      internalID: -2339007908642741600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_3
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 206
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 920f9e6e7f2f67fe0800000000000000
+      internalID: -1191497904847982551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_4
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 206
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f2accd5208cb580800000000000000
+      internalID: -8810025870937149561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_5
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 206
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a04d84b1c83f9e40800000000000000
+      internalID: 5665309260864372904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_6
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 206
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce8edb94599a0c70800000000000000
+      internalID: 8938124999141527245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_7
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 206
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bfc26262c257ac40800000000000000
+      internalID: 5523474462820978615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_8
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 206
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac6530f1bf98a870800000000000000
+      internalID: 8694374667226803367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_9
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 206
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03b5ed7336c228d0800000000000000
+      internalID: -2872515687851117812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_10
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 170
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae05b0b767dbdc4f0800000000000000
+      internalID: -806780441661320982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_11
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 170
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e43457e6d0c615f30800000000000000
+      internalID: 4562546702446576462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_12
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 170
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c876fe7c94c0220800000000000000
+      internalID: 2453417020073938035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_13
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 170
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c61c33b2266c3ee0800000000000000
+      internalID: -1280035894858082615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_14
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 170
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e73cd06a93ae430800000000000000
+      internalID: 3812923419880816276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 170
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa731c4f3998d8670800000000000000
+      internalID: 8542635336751200170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_16
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 170
+        width: 37
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c895b48fa548f50800000000000000
+      internalID: 6882726152991509545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_17
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 170
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034c2e3d863342e60800000000000000
+      internalID: 7936524968658125872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_18
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 170
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8426694a3f8e60c40800000000000000
+      internalID: 5478322129878803016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_19
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 170
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f7b61882e4e3c60800000000000000
+      internalID: 7799757540529241991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_20
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 134
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d8696e0254e1660800000000000000
+      internalID: 7358394848779865375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_21
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 134
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b60dbac88f7361c0800000000000000
+      internalID: -4511622176201439559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_22
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 134
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d48fc44f596b700800000000000000
+      internalID: 555796480522734889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_23
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 134
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6378abaeea51bb0800000000000000
+      internalID: -4965870690931099963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_24
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 134
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c011de0280c9b70800000000000000
+      internalID: 8907003100541291639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_25
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 134
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517032c18d9151a70800000000000000
+      internalID: 8796965863113819925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_26
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 134
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4debad2f75897f0800000000000000
+      internalID: -605637449317690205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_27
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 157
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b44560f179ae7a0800000000000000
+      internalID: -6347094565319324814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_28
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 154
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f4493a785263590800000000000000
+      internalID: -7694921648820695204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_29
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 135
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170a7b052b6810cf0800000000000000
+      internalID: -287800800758488975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_30
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 138
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45995a3a10b5ec0a0800000000000000
+      internalID: -6859445119840052908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_31
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 150
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d3467d47da74bd0800000000000000
+      internalID: -2645955538715394759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_32
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 150
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ee0f2da0ac0d9d0800000000000000
+      internalID: -2751477224485884309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_33
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 139
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19f2ddfaf1018bf0800000000000000
+      internalID: -323975520682051300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_34
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 139
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1458ff7acbd819e90800000000000000
+      internalID: -7020674502681983679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_35
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 138
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a82cf0a902c3a0e0800000000000000
+      internalID: -2259749241398482780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_36
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 97
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c565ea9d0ab4f6080800000000000000
+      internalID: -9192045160220961188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_37
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 97
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ae390c78eca7cc0800000000000000
+      internalID: -3712427860366726594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_38
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 97
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee6fad1d2e54a6e0800000000000000
+      internalID: -1827232000941003032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_39
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 97
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5e4054aaa1574b0800000000000000
+      internalID: -5443415256002665030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_40
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 97
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13fc70b11182e6070800000000000000
+      internalID: 8101456833619152689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_41
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 97
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4edc2bac956d9b010800000000000000
+      internalID: 1205230056439467492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_42
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 97
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee56e1bbb9b8f710800000000000000
+      internalID: 1727334672891272930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_43
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 97
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1c7f865c2143460800000000000000
+      internalID: 7220416741660672432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_44
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 97
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb1930ae3aa01890800000000000000
+      internalID: -7489298994364343315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_45
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 97
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1329711b2d39ffcb0800000000000000
+      internalID: -4827977742394355151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_46
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 50
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f889f6bf4efd9c050800000000000000
+      internalID: 5821430167917009039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_47
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 50
+        width: 34
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 961fb725fa5500100800000000000000
+      internalID: 72151805529420137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_48
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 50
+        width: 71
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01de9a7b9ac51d5b0800000000000000
+      internalID: -5345389398711472880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_49
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 50
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92441c4c6d2d9a90800000000000000
+      internalID: -7305633077368962405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_50
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 55
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2ec67c77282c8d0800000000000000
+      internalID: -2827554165076729149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_51
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 66
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511fd8c4133619d50800000000000000
+      internalID: 6742279180539261205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_52
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 61
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2567359831801930800000000000000
+      internalID: 4111928539810850093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_53
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 50
+        width: 37
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00895f9e1e6605610800000000000000
+      internalID: 1607898187450128384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_54
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 50
+        width: 25
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9161e82b1a84a7ff0800000000000000
+      internalID: -37637787556637159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_55
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 63
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 475457942f9461510800000000000000
+      internalID: 1519483229247456628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_56
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 52
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e382873475b39e9e0800000000000000
+      internalID: -1591675747318618050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_57
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 52
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0af9f9d30ac5f0e0800000000000000
+      internalID: -2236659522028832241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_58
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 58
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c801ea023bf5c73b0800000000000000
+      internalID: -5513426620856266612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_59
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 12
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ecad3eb9661acd0800000000000000
+      internalID: -2548643094386258333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_60
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 12
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da24b3ae6043c140800000000000000
+      internalID: 4738702076860967641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_61
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 12
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd2ffaea1ed50230800000000000000
+      internalID: 3604531283973058006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_62
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 12
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8253900275f80fb10800000000000000
+      internalID: 2013266637797012776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_63
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 12
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d7da24b4efb4290800000000000000
+      internalID: -7904945121724105462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_64
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 13
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d36aa957645a5b50800000000000000
+      internalID: 6582666608218104793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_65
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 13
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55012a326a97a2440800000000000000
+      internalID: 4911872098070302805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_66
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 13
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad92bf752aeac3bf0800000000000000
+      internalID: -343207459302987302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_floor_67
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 25
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2271ab11226ada770800000000000000
+      internalID: 8623731526740875042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      space_floor_0: 577173017114067370
+      space_floor_1: -1460737985595816312
+      space_floor_10: -806780441661320982
+      space_floor_11: 4562546702446576462
+      space_floor_12: 2453417020073938035
+      space_floor_13: -1280035894858082615
+      space_floor_14: 3812923419880816276
+      space_floor_15: 8542635336751200170
+      space_floor_16: 6882726152991509545
+      space_floor_17: 7936524968658125872
+      space_floor_18: 5478322129878803016
+      space_floor_19: 7799757540529241991
+      space_floor_2: -2339007908642741600
+      space_floor_20: 7358394848779865375
+      space_floor_21: -4511622176201439559
+      space_floor_22: 555796480522734889
+      space_floor_23: -4965870690931099963
+      space_floor_24: 8907003100541291639
+      space_floor_25: 8796965863113819925
+      space_floor_26: -605637449317690205
+      space_floor_27: -6347094565319324814
+      space_floor_28: -7694921648820695204
+      space_floor_29: -287800800758488975
+      space_floor_3: -1191497904847982551
+      space_floor_30: -6859445119840052908
+      space_floor_31: -2645955538715394759
+      space_floor_32: -2751477224485884309
+      space_floor_33: -323975520682051300
+      space_floor_34: -7020674502681983679
+      space_floor_35: -2259749241398482780
+      space_floor_36: -9192045160220961188
+      space_floor_37: -3712427860366726594
+      space_floor_38: -1827232000941003032
+      space_floor_39: -5443415256002665030
+      space_floor_4: -8810025870937149561
+      space_floor_40: 8101456833619152689
+      space_floor_41: 1205230056439467492
+      space_floor_42: 1727334672891272930
+      space_floor_43: 7220416741660672432
+      space_floor_44: -7489298994364343315
+      space_floor_45: -4827977742394355151
+      space_floor_46: 5821430167917009039
+      space_floor_47: 72151805529420137
+      space_floor_48: -5345389398711472880
+      space_floor_49: -7305633077368962405
+      space_floor_5: 5665309260864372904
+      space_floor_50: -2827554165076729149
+      space_floor_51: 6742279180539261205
+      space_floor_52: 4111928539810850093
+      space_floor_53: 1607898187450128384
+      space_floor_54: -37637787556637159
+      space_floor_55: 1519483229247456628
+      space_floor_56: -1591675747318618050
+      space_floor_57: -2236659522028832241
+      space_floor_58: -5513426620856266612
+      space_floor_59: -2548643094386258333
+      space_floor_6: 8938124999141527245
+      space_floor_60: 4738702076860967641
+      space_floor_61: 3604531283973058006
+      space_floor_62: 2013266637797012776
+      space_floor_63: -7904945121724105462
+      space_floor_64: 6582666608218104793
+      space_floor_65: 4911872098070302805
+      space_floor_66: -343207459302987302
+      space_floor_67: 8623731526740875042
+      space_floor_7: 5523474462820978615
+      space_floor_8: 8694374667226803367
+      space_floor_9: -2872515687851117812
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

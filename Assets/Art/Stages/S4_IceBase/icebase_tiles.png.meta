@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: 3b380c42f945b79458940f51d8d06ca1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3795404270334203540
+    second: icebase_tiles_0
+  - first:
+      213: -148581847393628864
+    second: icebase_tiles_1
+  - first:
+      213: 7793092454171485531
+    second: icebase_tiles_2
+  - first:
+      213: 141848263539891403
+    second: icebase_tiles_3
+  - first:
+      213: 7836068761876792998
+    second: icebase_tiles_4
+  - first:
+      213: -7028265416877388036
+    second: icebase_tiles_5
+  - first:
+      213: -2452294012298915638
+    second: icebase_tiles_6
+  - first:
+      213: -4718570639158750178
+    second: icebase_tiles_7
+  - first:
+      213: -8300178138834739055
+    second: icebase_tiles_8
+  - first:
+      213: -1666744519693767500
+    second: icebase_tiles_9
+  - first:
+      213: -1083386142520814673
+    second: icebase_tiles_10
+  - first:
+      213: -5808202204610302668
+    second: icebase_tiles_11
+  - first:
+      213: 4819965911490573080
+    second: icebase_tiles_12
+  - first:
+      213: -5992606572722287337
+    second: icebase_tiles_13
+  - first:
+      213: 8759433111821587891
+    second: icebase_tiles_14
+  - first:
+      213: -2085932396472866186
+    second: icebase_tiles_15
+  - first:
+      213: -6334190437124509558
+    second: icebase_tiles_16
+  - first:
+      213: 594062312242277481
+    second: icebase_tiles_17
+  - first:
+      213: -6184752304001349048
+    second: icebase_tiles_18
+  - first:
+      213: 350032203606496735
+    second: icebase_tiles_19
+  - first:
+      213: -5335425905792436390
+    second: icebase_tiles_20
+  - first:
+      213: -1603501815623553352
+    second: icebase_tiles_21
+  - first:
+      213: -7369192029963273542
+    second: icebase_tiles_22
+  - first:
+      213: -4217278368165641356
+    second: icebase_tiles_23
+  - first:
+      213: -236055491480276901
+    second: icebase_tiles_24
+  - first:
+      213: -7916153688541502435
+    second: icebase_tiles_25
+  - first:
+      213: 6859576357110248352
+    second: icebase_tiles_26
+  - first:
+      213: -3176987777831690608
+    second: icebase_tiles_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: icebase_tiles_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 168
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4965540331cfba430800000000000000
+      internalID: 3795404270334203540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_1
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 168
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d0806d89120fdf0800000000000000
+      internalID: -148581847393628864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_2
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 168
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b552ba82c40a62c60800000000000000
+      internalID: 7793092454171485531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_3
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 168
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc1d408e32f7f100800000000000000
+      internalID: 141848263539891403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_4
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 168
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6833b850f4fbc60800000000000000
+      internalID: 7836068761876792998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_5
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 168
+        width: 107
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe4cd737d5967e90800000000000000
+      internalID: -7028265416877388036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_6
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 170
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac01b10b693b7fdd0800000000000000
+      internalID: -2452294012298915638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_7
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 95
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14da55f005448eb0800000000000000
+      internalID: -4718570639158750178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_8
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 95
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 190ea4e75f7dfcc80800000000000000
+      internalID: -8300178138834739055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_9
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 95
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bce25ca0b88ed8e0800000000000000
+      internalID: -1666744519693767500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_10
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 95
+        width: 23
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3577c1b0a07f0f0800000000000000
+      internalID: -1083386142520814673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_11
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 95
+        width: 23
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43def8a3ede156fa0800000000000000
+      internalID: -5808202204610302668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_12
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 118
+        width: 49
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81333ef8575f3e240800000000000000
+      internalID: 4819965911490573080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_13
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 95
+        width: 50
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d8732821cf5dca0800000000000000
+      internalID: -5992606572722287337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_14
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 95
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b59be77102cf8970800000000000000
+      internalID: 8759433111821587891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_15
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 95
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a61c289874d03e0800000000000000
+      internalID: -2085932396472866186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_16
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 95
+        width: 47
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80748f7b5f6818a0800000000000000
+      internalID: -6334190437124509558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_17
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 19
+        width: 103
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ce5a786888e3800800000000000000
+      internalID: 594062312242277481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_18
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 19
+        width: 19
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a88383c885b2aa0800000000000000
+      internalID: -6184752304001349048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_19
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 19
+        width: 13
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd599e34f609bd400800000000000000
+      internalID: 350032203606496735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_20
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 19
+        width: 25
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5733df2862c4f5b0800000000000000
+      internalID: -5335425905792436390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_21
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 46
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be601b28973fb9e0800000000000000
+      internalID: -1603501815623553352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_22
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 19
+        width: 49
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba366474ee5bb990800000000000000
+      internalID: -7369192029963273542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_23
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 19
+        width: 50
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4734c821ba73975c0800000000000000
+      internalID: -4217278368165641356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_24
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 46
+        width: 48
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50b90bf7cc59bcf0800000000000000
+      internalID: -236055491480276901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_25
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 19
+        width: 48
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14e51f692c242290800000000000000
+      internalID: -7916153688541502435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_26
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 19
+        width: 49
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3793b6a5c123f50800000000000000
+      internalID: 6859576357110248352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icebase_tiles_27
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 21
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e959ec27219e3d0800000000000000
+      internalID: -3176987777831690608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      icebase_tiles_0: 3795404270334203540
+      icebase_tiles_1: -148581847393628864
+      icebase_tiles_10: -1083386142520814673
+      icebase_tiles_11: -5808202204610302668
+      icebase_tiles_12: 4819965911490573080
+      icebase_tiles_13: -5992606572722287337
+      icebase_tiles_14: 8759433111821587891
+      icebase_tiles_15: -2085932396472866186
+      icebase_tiles_16: -6334190437124509558
+      icebase_tiles_17: 594062312242277481
+      icebase_tiles_18: -6184752304001349048
+      icebase_tiles_19: 350032203606496735
+      icebase_tiles_2: 7793092454171485531
+      icebase_tiles_20: -5335425905792436390
+      icebase_tiles_21: -1603501815623553352
+      icebase_tiles_22: -7369192029963273542
+      icebase_tiles_23: -4217278368165641356
+      icebase_tiles_24: -236055491480276901
+      icebase_tiles_25: -7916153688541502435
+      icebase_tiles_26: 6859576357110248352
+      icebase_tiles_27: -3176987777831690608
+      icebase_tiles_3: 141848263539891403
+      icebase_tiles_4: 7836068761876792998
+      icebase_tiles_5: -7028265416877388036
+      icebase_tiles_6: -2452294012298915638
+      icebase_tiles_7: -4718570639158750178
+      icebase_tiles_8: -8300178138834739055
+      icebase_tiles_9: -1666744519693767500
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

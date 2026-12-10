@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: 063371acf46b6d6459d2f2d5318ca555
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7988101620799842253
+    second: ruins_golem_and_mobs_0
+  - first:
+      213: -6816514354531284006
+    second: ruins_golem_and_mobs_1
+  - first:
+      213: -6315323815132615617
+    second: ruins_golem_and_mobs_2
+  - first:
+      213: -2836845987201335196
+    second: ruins_golem_and_mobs_3
+  - first:
+      213: 4617940958352535343
+    second: ruins_golem_and_mobs_4
+  - first:
+      213: 6976945669876254021
+    second: ruins_golem_and_mobs_5
+  - first:
+      213: 4509589667084657472
+    second: ruins_golem_and_mobs_6
+  - first:
+      213: 6190837908037267455
+    second: ruins_golem_and_mobs_7
+  - first:
+      213: -4448637536908699387
+    second: ruins_golem_and_mobs_8
+  - first:
+      213: 8372731039110320941
+    second: ruins_golem_and_mobs_9
+  - first:
+      213: -3108266975092169612
+    second: ruins_golem_and_mobs_10
+  - first:
+      213: 5754192740117699970
+    second: ruins_golem_and_mobs_11
+  - first:
+      213: -2844970601978113502
+    second: ruins_golem_and_mobs_12
+  - first:
+      213: 94161912333959408
+    second: ruins_golem_and_mobs_13
+  - first:
+      213: -138338051122889213
+    second: ruins_golem_and_mobs_14
+  - first:
+      213: -4034951901133155627
+    second: ruins_golem_and_mobs_15
+  - first:
+      213: -8615501688888311300
+    second: ruins_golem_and_mobs_16
+  - first:
+      213: -8779532645105955692
+    second: ruins_golem_and_mobs_17
+  - first:
+      213: 6933438620230299834
+    second: ruins_golem_and_mobs_18
+  - first:
+      213: 5957939549527123901
+    second: ruins_golem_and_mobs_19
+  - first:
+      213: 4296962454287172700
+    second: ruins_golem_and_mobs_20
+  - first:
+      213: -9063861945688439750
+    second: ruins_golem_and_mobs_21
+  - first:
+      213: 1178440499110093706
+    second: ruins_golem_and_mobs_22
+  - first:
+      213: -4712629794895077467
+    second: ruins_golem_and_mobs_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_0
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 438
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc72f71f9107bde60800000000000000
+      internalID: 7988101620799842253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_1
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 432
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adbcfcb5f40e661a0800000000000000
+      internalID: -6816514354531284006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_2
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 254
+        width: 224
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ca47d33767b58a0800000000000000
+      internalID: -6315323815132615617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_3
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 254
+        width: 207
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4604f5ada9f71a8d0800000000000000
+      internalID: -2836845987201335196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_4
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 358
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f6450b5d8361040800000000000000
+      internalID: 4617940958352535343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_5
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 254
+        width: 192
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5458c2e0f1713d060800000000000000
+      internalID: 6976945669876254021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_6
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 342
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0436a5dc8e7459e30800000000000000
+      internalID: 4509589667084657472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_7
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 342
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff6592e6464ae550800000000000000
+      internalID: 6190837908037267455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_8
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 317
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5099616eab34342c0800000000000000
+      internalID: -4448637536908699387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_9
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 314
+        width: 42
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23de0af48ae13470800000000000000
+      internalID: 8372731039110320941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_10
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 300
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474ad8a87a73dd4d0800000000000000
+      internalID: -3108266975092169612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_11
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 291
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28dd8d36fcffadf40800000000000000
+      internalID: 5754192740117699970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_12
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 287
+        width: 36
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2225aa09f42a488d0800000000000000
+      internalID: -2844970601978113502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_13
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 101
+        width: 81
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f08908a2c78e4100800000000000000
+      internalID: 94161912333959408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_14
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 102
+        width: 67
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e76e38646841ef0800000000000000
+      internalID: -138338051122889213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_15
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 102
+        width: 95
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2db2fbf98f008c0800000000000000
+      internalID: -4034951901133155627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_16
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 101
+        width: 73
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1c8006cd69f6880800000000000000
+      internalID: -8615501688888311300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_17
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 101
+        width: 71
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c83824395d82680800000000000000
+      internalID: -8779532645105955692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_18
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 86
+        width: 251
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab03dcea0b5883060800000000000000
+      internalID: 6933438620230299834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_19
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 36
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7a0da247adea250800000000000000
+      internalID: 5957939549527123901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_20
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 36
+        width: 88
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c544afcf590e1ab30800000000000000
+      internalID: 4296962454287172700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_21
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 36
+        width: 73
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a344f023591b63280800000000000000
+      internalID: -9063861945688439750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_22
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 36
+        width: 85
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83246ae369aa5010800000000000000
+      internalID: 1178440499110093706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_golem_and_mobs_23
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 36
+        width: 70
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af5b5d8b20699eb0800000000000000
+      internalID: -4712629794895077467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ruins_golem_and_mobs_0: 7988101620799842253
+      ruins_golem_and_mobs_1: -6816514354531284006
+      ruins_golem_and_mobs_10: -3108266975092169612
+      ruins_golem_and_mobs_11: 5754192740117699970
+      ruins_golem_and_mobs_12: -2844970601978113502
+      ruins_golem_and_mobs_13: 94161912333959408
+      ruins_golem_and_mobs_14: -138338051122889213
+      ruins_golem_and_mobs_15: -4034951901133155627
+      ruins_golem_and_mobs_16: -8615501688888311300
+      ruins_golem_and_mobs_17: -8779532645105955692
+      ruins_golem_and_mobs_18: 6933438620230299834
+      ruins_golem_and_mobs_19: 5957939549527123901
+      ruins_golem_and_mobs_2: -6315323815132615617
+      ruins_golem_and_mobs_20: 4296962454287172700
+      ruins_golem_and_mobs_21: -9063861945688439750
+      ruins_golem_and_mobs_22: 1178440499110093706
+      ruins_golem_and_mobs_23: -4712629794895077467
+      ruins_golem_and_mobs_3: -2836845987201335196
+      ruins_golem_and_mobs_4: 4617940958352535343
+      ruins_golem_and_mobs_5: 6976945669876254021
+      ruins_golem_and_mobs_6: 4509589667084657472
+      ruins_golem_and_mobs_7: 6190837908037267455
+      ruins_golem_and_mobs_8: -4448637536908699387
+      ruins_golem_and_mobs_9: 8372731039110320941
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

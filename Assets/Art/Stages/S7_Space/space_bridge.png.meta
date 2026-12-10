@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 63e6ed7a5d8a79c47a052d6ffa6655d1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5807083124139157485
+    second: space_bridge_0
+  - first:
+      213: -6243817784140481715
+    second: space_bridge_1
+  - first:
+      213: 5284482203886492622
+    second: space_bridge_2
+  - first:
+      213: -3294650223070381871
+    second: space_bridge_3
+  - first:
+      213: -1344455442060600076
+    second: space_bridge_4
+  - first:
+      213: -5892005236338333359
+    second: space_bridge_5
+  - first:
+      213: -1043578146650547312
+    second: space_bridge_6
+  - first:
+      213: -8703281384834105094
+    second: space_bridge_7
+  - first:
+      213: -6819675034550603168
+    second: space_bridge_8
+  - first:
+      213: 5753360881875582448
+    second: space_bridge_9
+  - first:
+      213: 8540926824379835079
+    second: space_bridge_10
+  - first:
+      213: -164424687757961603
+    second: space_bridge_11
+  - first:
+      213: 9222710296789769236
+    second: space_bridge_12
+  - first:
+      213: -3201615124711795156
+    second: space_bridge_13
+  - first:
+      213: -896275881597171209
+    second: space_bridge_14
+  - first:
+      213: -4007377570455911563
+    second: space_bridge_15
+  - first:
+      213: -6636042132733896512
+    second: space_bridge_16
+  - first:
+      213: 8888762937401115277
+    second: space_bridge_17
+  - first:
+      213: -1022385966050727792
+    second: space_bridge_18
+  - first:
+      213: 5946730992990684933
+    second: space_bridge_19
+  - first:
+      213: 7496960991559262995
+    second: space_bridge_20
+  - first:
+      213: 6360532942156234921
+    second: space_bridge_21
+  - first:
+      213: -6627731159976687402
+    second: space_bridge_22
+  - first:
+      213: 4657251262353202044
+    second: space_bridge_23
+  - first:
+      213: 4677990358108893747
+    second: space_bridge_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: space_bridge_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 216
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7ea7b8557e69050800000000000000
+      internalID: 5807083124139157485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_1
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 216
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b3a067ec08959a0800000000000000
+      internalID: -6243817784140481715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_2
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 218
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb1788e090465940800000000000000
+      internalID: 5284482203886492622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_3
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 205
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d87ab2f31d0742d0800000000000000
+      internalID: -3294650223070381871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_4
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 206
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc13af06e8875de0800000000000000
+      internalID: -1344455442060600076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_5
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 206
+        width: 11
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159ef4964746b3ea0800000000000000
+      internalID: -5892005236338333359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_6
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 205
+        width: 161
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b988964377481f0800000000000000
+      internalID: -1043578146650547312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_7
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 217
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af081b441bbb73780800000000000000
+      internalID: -8703281384834105094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_8
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 166
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062f20230b5ab51a0800000000000000
+      internalID: -6819675034550603168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_9
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 165
+        width: 19
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd72dc4d3b08df40800000000000000
+      internalID: 5753360881875582448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_10
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 166
+        width: 12
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2e3cbe1b7778670800000000000000
+      internalID: 8540926824379835079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_11
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 166
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76d1ed1e98d7bdf0800000000000000
+      internalID: -164424687757961603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_12
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 176
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41cdd72a626adff70800000000000000
+      internalID: 9222710296789769236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_13
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 181
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c261908c1049193d0800000000000000
+      internalID: -3201615124711795156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_14
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 178
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f986a895d9cf83f0800000000000000
+      internalID: -896275881597171209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_15
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 181
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5738b18e45fe268c0800000000000000
+      internalID: -4007377570455911563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_16
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 166
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8dedbe6da08e3a0800000000000000
+      internalID: -6636042132733896512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_17
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 128
+        width: 11
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8283700cca3b5b70800000000000000
+      internalID: 8888762937401115277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_18
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 128
+        width: 11
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098a3367161cfc1f0800000000000000
+      internalID: -1022385966050727792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_19
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 128
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507040cb458078250800000000000000
+      internalID: 5946730992990684933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_20
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 127
+        width: 8
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313a9dc1d4e8a0860800000000000000
+      internalID: 7496960991559262995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_21
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 130
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a08467e207254850800000000000000
+      internalID: 6360532942156234921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_22
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 128
+        width: 6
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d84dce00a19504a0800000000000000
+      internalID: -6627731159976687402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_23
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 126
+        width: 194
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b5d421951e1a040800000000000000
+      internalID: 4657251262353202044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: space_bridge_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 371
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33278c5127f8be040800000000000000
+      internalID: 4677990358108893747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      space_bridge_0: 5807083124139157485
+      space_bridge_1: -6243817784140481715
+      space_bridge_10: 8540926824379835079
+      space_bridge_11: -164424687757961603
+      space_bridge_12: 9222710296789769236
+      space_bridge_13: -3201615124711795156
+      space_bridge_14: -896275881597171209
+      space_bridge_15: -4007377570455911563
+      space_bridge_16: -6636042132733896512
+      space_bridge_17: 8888762937401115277
+      space_bridge_18: -1022385966050727792
+      space_bridge_19: 5946730992990684933
+      space_bridge_2: 5284482203886492622
+      space_bridge_20: 7496960991559262995
+      space_bridge_21: 6360532942156234921
+      space_bridge_22: -6627731159976687402
+      space_bridge_23: 4657251262353202044
+      space_bridge_24: 4677990358108893747
+      space_bridge_3: -3294650223070381871
+      space_bridge_4: -1344455442060600076
+      space_bridge_5: -5892005236338333359
+      space_bridge_6: -1043578146650547312
+      space_bridge_7: -8703281384834105094
+      space_bridge_8: -6819675034550603168
+      space_bridge_9: 5753360881875582448
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

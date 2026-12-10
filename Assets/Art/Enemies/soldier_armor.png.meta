@@ -1,0 +1,1547 @@
+fileFormatVersion: 2
+guid: 42771705b28bbdd46b2eb474e0a6a57a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3756573611568586490
+    second: soldier_armor_0
+  - first:
+      213: 962814992088451317
+    second: soldier_armor_1
+  - first:
+      213: -8164489196668017732
+    second: soldier_armor_2
+  - first:
+      213: 6472406444994937425
+    second: soldier_armor_3
+  - first:
+      213: 1264262150550193689
+    second: soldier_armor_4
+  - first:
+      213: 6373698013573266989
+    second: soldier_armor_5
+  - first:
+      213: -5624513269646556535
+    second: soldier_armor_6
+  - first:
+      213: 8497068233260897885
+    second: soldier_armor_7
+  - first:
+      213: 1289007792019936750
+    second: soldier_armor_8
+  - first:
+      213: 7155785089490915192
+    second: soldier_armor_9
+  - first:
+      213: -294603698529103953
+    second: soldier_armor_10
+  - first:
+      213: 9201421829698344327
+    second: soldier_armor_11
+  - first:
+      213: 6902379394183290695
+    second: soldier_armor_12
+  - first:
+      213: 1468602783880501485
+    second: soldier_armor_13
+  - first:
+      213: -7575219583345831586
+    second: soldier_armor_14
+  - first:
+      213: 5012197440475789686
+    second: soldier_armor_15
+  - first:
+      213: 8507576122683150116
+    second: soldier_armor_16
+  - first:
+      213: -201118377333560008
+    second: soldier_armor_17
+  - first:
+      213: 2978327274998587253
+    second: soldier_armor_18
+  - first:
+      213: 91750718750310929
+    second: soldier_armor_19
+  - first:
+      213: 1526303672793921813
+    second: soldier_armor_20
+  - first:
+      213: -311298345170868872
+    second: soldier_armor_21
+  - first:
+      213: 4046317731341046154
+    second: soldier_armor_22
+  - first:
+      213: -2988760189225778388
+    second: soldier_armor_23
+  - first:
+      213: 4085874350550228705
+    second: soldier_armor_24
+  - first:
+      213: 7134749968405433590
+    second: soldier_armor_25
+  - first:
+      213: 1980379649330942416
+    second: soldier_armor_26
+  - first:
+      213: 4094708708075914808
+    second: soldier_armor_27
+  - first:
+      213: 9021048632203139758
+    second: soldier_armor_28
+  - first:
+      213: -5829814842647899826
+    second: soldier_armor_29
+  - first:
+      213: -6373195100712066762
+    second: soldier_armor_30
+  - first:
+      213: 8668891708743612308
+    second: soldier_armor_31
+  - first:
+      213: 1339355497621491297
+    second: soldier_armor_32
+  - first:
+      213: -2940582074757554129
+    second: soldier_armor_33
+  - first:
+      213: -3388897616816186962
+    second: soldier_armor_34
+  - first:
+      213: 4041283128036533562
+    second: soldier_armor_35
+  - first:
+      213: -4592955120073960068
+    second: soldier_armor_36
+  - first:
+      213: -259884234532689884
+    second: soldier_armor_37
+  - first:
+      213: 8441584150848139024
+    second: soldier_armor_38
+  - first:
+      213: -6263195497223461515
+    second: soldier_armor_39
+  - first:
+      213: -783372682838325769
+    second: soldier_armor_40
+  - first:
+      213: -6426845120732234943
+    second: soldier_armor_41
+  - first:
+      213: -7657747036186929499
+    second: soldier_armor_42
+  - first:
+      213: 6448671996328744600
+    second: soldier_armor_43
+  - first:
+      213: -3213750105936339597
+    second: soldier_armor_44
+  - first:
+      213: 1464677802892028295
+    second: soldier_armor_45
+  - first:
+      213: -6587861480568198290
+    second: soldier_armor_46
+  - first:
+      213: -1172006599848754898
+    second: soldier_armor_47
+  - first:
+      213: 1736054819352049094
+    second: soldier_armor_48
+  - first:
+      213: 2110943944718701812
+    second: soldier_armor_49
+  - first:
+      213: -6169438315324896216
+    second: soldier_armor_50
+  - first:
+      213: 8061738429454373834
+    second: soldier_armor_51
+  - first:
+      213: -243663885889678451
+    second: soldier_armor_52
+  - first:
+      213: 6872388637847739140
+    second: soldier_armor_53
+  - first:
+      213: -1881745200896162961
+    second: soldier_armor_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: soldier_armor_0
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 234
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60129d51438fddbc0800000000000000
+      internalID: -3756573611568586490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_1
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 234
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f84ad3522b9c5d00800000000000000
+      internalID: 962814992088451317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_2
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 234
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb3a61c3558e1be80800000000000000
+      internalID: -8164489196668017732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_3
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 234
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1524fd39e5b92d950800000000000000
+      internalID: 6472406444994937425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_4
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 234
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91604824abf8b8110800000000000000
+      internalID: 1264262150550193689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_5
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 234
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2eb5a4f29ce37850800000000000000
+      internalID: 6373698013573266989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_6
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 234
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9820f303bf6b1f1b0800000000000000
+      internalID: -5624513269646556535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_7
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 234
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5695cbe986abe570800000000000000
+      internalID: 8497068233260897885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_8
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 190
+        width: 43
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee51f04e1c973e110800000000000000
+      internalID: 1289007792019936750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_9
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 190
+        width: 40
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f842c30a47e4360800000000000000
+      internalID: 7155785089490915192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_10
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 190
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf08af3f7b59ebf0800000000000000
+      internalID: -294603698529103953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_11
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 190
+        width: 44
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 785d1b3276402bf70800000000000000
+      internalID: 9201421829698344327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_12
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 190
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f55471d7d2acf50800000000000000
+      internalID: 6902379394183290695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_13
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 190
+        width: 44
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8d8517376816410800000000000000
+      internalID: 1468602783880501485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_14
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 190
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51d6179ce96fd690800000000000000
+      internalID: -7575219583345831586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_15
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 190
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6797eaf2407ee8540800000000000000
+      internalID: 5012197440475789686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_16
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 147
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fcf14986bf01670800000000000000
+      internalID: 8507576122683150116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_17
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 147
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83dea31c6eb753df0800000000000000
+      internalID: -201118377333560008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_18
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 147
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57fd52370e4255920800000000000000
+      internalID: 2978327274998587253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_19
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 151
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112cff6eac6f54100800000000000000
+      internalID: 91750718750310929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_20
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 152
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519714c8a158e2510800000000000000
+      internalID: 1526303672793921813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_21
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 147
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8756cecedcb0eabf0800000000000000
+      internalID: -311298345170868872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_22
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 147
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8192f0d988672830800000000000000
+      internalID: 4046317731341046154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_23
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 147
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c234e5a617ac586d0800000000000000
+      internalID: -2988760189225778388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_24
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 100
+        width: 49
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee1d6de211f3b830800000000000000
+      internalID: 4085874350550228705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_25
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 100
+        width: 45
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc09047b49b30360800000000000000
+      internalID: 7134749968405433590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_26
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 100
+        width: 64
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d198ce6cc8bb7b10800000000000000
+      internalID: 1980379649330942416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_27
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 100
+        width: 58
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836409310e353d830800000000000000
+      internalID: 4094708708075914808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_28
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 100
+        width: 60
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaaddf77fe3313d70800000000000000
+      internalID: 9021048632203139758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_29
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 100
+        width: 64
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e411cadc946581fa0800000000000000
+      internalID: -5829814842647899826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_30
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 100
+        width: 60
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6312cc192dcdd87a0800000000000000
+      internalID: -6373195100712066762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_31
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 100
+        width: 51
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497fdff44171e4870800000000000000
+      internalID: 8668891708743612308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_32
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 57
+        width: 39
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e02b79ab8569210800000000000000
+      internalID: 1339355497621491297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_33
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 57
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f20e131de24f037d0800000000000000
+      internalID: -2940582074757554129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_34
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 82
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea9d089929738f0d0800000000000000
+      internalID: -3388897616816186962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_35
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 79
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35a563e795851830800000000000000
+      internalID: 4041283128036533562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_36
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 57
+        width: 38
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c751eae17ab8240c0800000000000000
+      internalID: -4592955120073960068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_37
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 57
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42864f56aa4b46cf0800000000000000
+      internalID: -259884234532689884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_38
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 57
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01feedc4f08862570800000000000000
+      internalID: 8441584150848139024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_39
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 79
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5756b2d01e8a419a0800000000000000
+      internalID: -6263195497223461515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_40
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 81
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f54da802b6e025f0800000000000000
+      internalID: -783372682838325769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_41
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 57
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b7d40e9624fc6a0800000000000000
+      internalID: -6426845120732234943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_42
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 83
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a61740a4a73ab590800000000000000
+      internalID: -7657747036186929499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_43
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 80
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8961f2e93094e7950800000000000000
+      internalID: 6448671996328744600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_44
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 57
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d5aca4e477663d0800000000000000
+      internalID: -3213750105936339597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_45
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 80
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78967c793b4935410800000000000000
+      internalID: 1464677802892028295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_46
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 57
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6be04d23e63394a0800000000000000
+      internalID: -6587861480568198290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_47
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 9
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e210a9df4323cbfe0800000000000000
+      internalID: -1172006599848754898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_48
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 9
+        width: 27
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5751209a4b71810800000000000000
+      internalID: 1736054819352049094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_49
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 9
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f458bd55549b4d10800000000000000
+      internalID: 2110943944718701812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_50
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 10
+        width: 46
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c006f0a80c16aa0800000000000000
+      internalID: -6169438315324896216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_51
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 10
+        width: 54
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac35ebf736c01ef60800000000000000
+      internalID: 8061738429454373834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_52
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 10
+        width: 60
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8354fc9cf45e9cf0800000000000000
+      internalID: -243663885889678451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_53
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 11
+        width: 59
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b585dfd01af5f50800000000000000
+      internalID: 6872388637847739140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_armor_54
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 11
+        width: 68
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63c9cea5b2b2e5e0800000000000000
+      internalID: -1881745200896162961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      soldier_armor_0: -3756573611568586490
+      soldier_armor_1: 962814992088451317
+      soldier_armor_10: -294603698529103953
+      soldier_armor_11: 9201421829698344327
+      soldier_armor_12: 6902379394183290695
+      soldier_armor_13: 1468602783880501485
+      soldier_armor_14: -7575219583345831586
+      soldier_armor_15: 5012197440475789686
+      soldier_armor_16: 8507576122683150116
+      soldier_armor_17: -201118377333560008
+      soldier_armor_18: 2978327274998587253
+      soldier_armor_19: 91750718750310929
+      soldier_armor_2: -8164489196668017732
+      soldier_armor_20: 1526303672793921813
+      soldier_armor_21: -311298345170868872
+      soldier_armor_22: 4046317731341046154
+      soldier_armor_23: -2988760189225778388
+      soldier_armor_24: 4085874350550228705
+      soldier_armor_25: 7134749968405433590
+      soldier_armor_26: 1980379649330942416
+      soldier_armor_27: 4094708708075914808
+      soldier_armor_28: 9021048632203139758
+      soldier_armor_29: -5829814842647899826
+      soldier_armor_3: 6472406444994937425
+      soldier_armor_30: -6373195100712066762
+      soldier_armor_31: 8668891708743612308
+      soldier_armor_32: 1339355497621491297
+      soldier_armor_33: -2940582074757554129
+      soldier_armor_34: -3388897616816186962
+      soldier_armor_35: 4041283128036533562
+      soldier_armor_36: -4592955120073960068
+      soldier_armor_37: -259884234532689884
+      soldier_armor_38: 8441584150848139024
+      soldier_armor_39: -6263195497223461515
+      soldier_armor_4: 1264262150550193689
+      soldier_armor_40: -783372682838325769
+      soldier_armor_41: -6426845120732234943
+      soldier_armor_42: -7657747036186929499
+      soldier_armor_43: 6448671996328744600
+      soldier_armor_44: -3213750105936339597
+      soldier_armor_45: 1464677802892028295
+      soldier_armor_46: -6587861480568198290
+      soldier_armor_47: -1172006599848754898
+      soldier_armor_48: 1736054819352049094
+      soldier_armor_49: 2110943944718701812
+      soldier_armor_5: 6373698013573266989
+      soldier_armor_50: -6169438315324896216
+      soldier_armor_51: 8061738429454373834
+      soldier_armor_52: -243663885889678451
+      soldier_armor_53: 6872388637847739140
+      soldier_armor_54: -1881745200896162961
+      soldier_armor_6: -5624513269646556535
+      soldier_armor_7: 8497068233260897885
+      soldier_armor_8: 1289007792019936750
+      soldier_armor_9: 7155785089490915192
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

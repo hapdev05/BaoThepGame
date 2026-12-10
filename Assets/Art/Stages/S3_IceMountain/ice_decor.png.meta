@@ -1,0 +1,1417 @@
+fileFormatVersion: 2
+guid: ef056ab8d3472544c888621ac516fc21
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6773744284005034848
+    second: ice_decor_0
+  - first:
+      213: 5126569435801530006
+    second: ice_decor_1
+  - first:
+      213: -4465326551974785057
+    second: ice_decor_2
+  - first:
+      213: -2517993190881148421
+    second: ice_decor_3
+  - first:
+      213: 5540963209497423641
+    second: ice_decor_4
+  - first:
+      213: 2595094542495136568
+    second: ice_decor_5
+  - first:
+      213: -7193328177955904798
+    second: ice_decor_6
+  - first:
+      213: -7000734651771758114
+    second: ice_decor_7
+  - first:
+      213: -8883065849882274184
+    second: ice_decor_8
+  - first:
+      213: 7360598787159486815
+    second: ice_decor_9
+  - first:
+      213: -6574906046933172144
+    second: ice_decor_10
+  - first:
+      213: 6040618503682618884
+    second: ice_decor_11
+  - first:
+      213: 4832995808326868744
+    second: ice_decor_12
+  - first:
+      213: -3336002010008190075
+    second: ice_decor_13
+  - first:
+      213: 2216928205418589216
+    second: ice_decor_14
+  - first:
+      213: 8610082598905687343
+    second: ice_decor_15
+  - first:
+      213: -8305903400521099905
+    second: ice_decor_16
+  - first:
+      213: 8749438388211840205
+    second: ice_decor_17
+  - first:
+      213: -970716219736435949
+    second: ice_decor_18
+  - first:
+      213: -8956375744965818976
+    second: ice_decor_19
+  - first:
+      213: 7058810643561804794
+    second: ice_decor_20
+  - first:
+      213: 4526116549491223140
+    second: ice_decor_21
+  - first:
+      213: -3059327376616243088
+    second: ice_decor_22
+  - first:
+      213: 6399205902213828136
+    second: ice_decor_23
+  - first:
+      213: 438667920437549416
+    second: ice_decor_24
+  - first:
+      213: 7261201991556021511
+    second: ice_decor_25
+  - first:
+      213: -4631257876925436022
+    second: ice_decor_26
+  - first:
+      213: 6613670957557254354
+    second: ice_decor_27
+  - first:
+      213: -6848461764170934892
+    second: ice_decor_28
+  - first:
+      213: -5867901239640292323
+    second: ice_decor_29
+  - first:
+      213: -7262501724534240010
+    second: ice_decor_30
+  - first:
+      213: -4941697049066977210
+    second: ice_decor_31
+  - first:
+      213: 8020990233738134529
+    second: ice_decor_32
+  - first:
+      213: -7136487840808273634
+    second: ice_decor_33
+  - first:
+      213: -1443948820745333914
+    second: ice_decor_34
+  - first:
+      213: -5134470508564599230
+    second: ice_decor_35
+  - first:
+      213: 127849493513445027
+    second: ice_decor_36
+  - first:
+      213: 7713902381197231977
+    second: ice_decor_37
+  - first:
+      213: 4980702784315676601
+    second: ice_decor_38
+  - first:
+      213: 7623360228354201704
+    second: ice_decor_39
+  - first:
+      213: 3242590081958751805
+    second: ice_decor_40
+  - first:
+      213: 4930582152612910366
+    second: ice_decor_41
+  - first:
+      213: -2680220306630378411
+    second: ice_decor_42
+  - first:
+      213: 256450593276218453
+    second: ice_decor_43
+  - first:
+      213: -5420172756870276042
+    second: ice_decor_44
+  - first:
+      213: -310229868233924381
+    second: ice_decor_45
+  - first:
+      213: -4182817414134887830
+    second: ice_decor_46
+  - first:
+      213: 5903766146512528863
+    second: ice_decor_47
+  - first:
+      213: 361382030274372549
+    second: ice_decor_48
+  - first:
+      213: 3935521154202929912
+    second: ice_decor_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ice_decor_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 169
+        width: 90
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06be377998c210e50800000000000000
+      internalID: 6773744284005034848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 168
+        width: 39
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e23597dbb352740800000000000000
+      internalID: 5126569435801530006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_2
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 170
+        width: 62
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf4c67c829f702c0800000000000000
+      internalID: -4465326551974785057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_3
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 212
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf14da6a88a4e0dd0800000000000000
+      internalID: -2517993190881148421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_4
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 196
+        width: 31
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f2a978ea475ec40800000000000000
+      internalID: 5540963209497423641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_5
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 201
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b3afbacb0a30420800000000000000
+      internalID: 2595094542495136568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_6
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 196
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e26120522a2c2c90800000000000000
+      internalID: -7193328177955904798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_7
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 199
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9506afce468de90800000000000000
+      internalID: -7000734651771758114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_8
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 174
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8761d5d8ca209b480800000000000000
+      internalID: -8883065849882274184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_9
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 168
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51ffca4999162660800000000000000
+      internalID: 7360598787159486815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_10
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 174
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0500bf029cd31c4a0800000000000000
+      internalID: -6574906046933172144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_11
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 171
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40677a7468694d350800000000000000
+      internalID: 6040618503682618884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_12
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 169
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f5644d410421340800000000000000
+      internalID: 4832995808326868744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_13
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 134
+        width: 68
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5830977c8d324b1d0800000000000000
+      internalID: -3336002010008190075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_14
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 152
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ce480057c14ce10800000000000000
+      internalID: 2216928205418589216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_15
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 147
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2dab8a61882d7770800000000000000
+      internalID: 8610082598905687343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_16
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 147
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f751b312dd08bbc80800000000000000
+      internalID: -8305903400521099905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_17
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 128
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc478898bdf3c6970800000000000000
+      internalID: 8749438388211840205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_18
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 118
+        width: 42
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31356e0cdb25782f0800000000000000
+      internalID: -970716219736435949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_19
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 106
+        width: 39
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5436e76bf84b380800000000000000
+      internalID: -8956375744965818976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_20
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 77
+        width: 44
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af37f3291eee5f160800000000000000
+      internalID: 7058810643561804794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_21
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 77
+        width: 71
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ae078750fffce30800000000000000
+      internalID: 4526116549491223140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_22
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 113
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0704921c5f51b85d0800000000000000
+      internalID: -3059327376616243088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_23
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 110
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ec9061ddb8ec850800000000000000
+      internalID: 6399205902213828136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_24
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 109
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8691a044626761600800000000000000
+      internalID: 438667920437549416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_25
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 123
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d3e056db8f4c460800000000000000
+      internalID: 7261201991556021511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_26
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 115
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f21a69f777abfb0800000000000000
+      internalID: -4631257876925436022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_27
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 123
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d88486f1ba78cb50800000000000000
+      internalID: 6613670957557254354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_28
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 105
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4951fb86f4065f0a0800000000000000
+      internalID: -6848461764170934892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_29
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 107
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d148a2a79e6019ea0800000000000000
+      internalID: -5867901239640292323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_30
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 76
+        width: 39
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc8970f829663b90800000000000000
+      internalID: -7262501724534240010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_31
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 71
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64844c257b09b6bb0800000000000000
+      internalID: -4941697049066977210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_32
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 68
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104c6dcde18405f60800000000000000
+      internalID: 8020990233738134529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_33
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 69
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e197ab89e1a16fc90800000000000000
+      internalID: -7136487840808273634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_34
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 69
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66351a9a23016fbe0800000000000000
+      internalID: -1443948820745333914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_35
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 82
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ea94ba642beb8b0800000000000000
+      internalID: -5134470508564599230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_36
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 64
+        width: 51
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae159ddf6636c100800000000000000
+      internalID: 127849493513445027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_37
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 71
+        width: 13
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9670d4f78594d0b60800000000000000
+      internalID: 7713902381197231977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_38
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 44
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b75fee1bc20f1540800000000000000
+      internalID: 4980702784315676601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_39
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 44
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86894e5ccbd9bc960800000000000000
+      internalID: 7623360228354201704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_40
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 46
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e2b53ef7efffc20800000000000000
+      internalID: 3242590081958751805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_41
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 47
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e159f5e2852fc6440800000000000000
+      internalID: 4930582152612910366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_42
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 45
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55cf18fd4d1fdcad0800000000000000
+      internalID: -2680220306630378411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_43
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 64
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ccaa2b4781f8300800000000000000
+      internalID: 256450593276218453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_44
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 4
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c5f7d489da7c4b0800000000000000
+      internalID: -5420172756870276042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_45
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 6
+        width: 60
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e063391497d1bbf0800000000000000
+      internalID: -310229868233924381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_46
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 5
+        width: 111
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a0c2e29b5a3f5c0800000000000000
+      internalID: -4182817414134887830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_47
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 5
+        width: 86
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd52bdfd7046ee150800000000000000
+      internalID: 5903766146512528863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_48
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 42
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3a6b6ba03e30500800000000000000
+      internalID: 361382030274372549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_decor_49
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 39
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa0d4273a7cd9630800000000000000
+      internalID: 3935521154202929912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ice_decor_0: 6773744284005034848
+      ice_decor_1: 5126569435801530006
+      ice_decor_10: -6574906046933172144
+      ice_decor_11: 6040618503682618884
+      ice_decor_12: 4832995808326868744
+      ice_decor_13: -3336002010008190075
+      ice_decor_14: 2216928205418589216
+      ice_decor_15: 8610082598905687343
+      ice_decor_16: -8305903400521099905
+      ice_decor_17: 8749438388211840205
+      ice_decor_18: -970716219736435949
+      ice_decor_19: -8956375744965818976
+      ice_decor_2: -4465326551974785057
+      ice_decor_20: 7058810643561804794
+      ice_decor_21: 4526116549491223140
+      ice_decor_22: -3059327376616243088
+      ice_decor_23: 6399205902213828136
+      ice_decor_24: 438667920437549416
+      ice_decor_25: 7261201991556021511
+      ice_decor_26: -4631257876925436022
+      ice_decor_27: 6613670957557254354
+      ice_decor_28: -6848461764170934892
+      ice_decor_29: -5867901239640292323
+      ice_decor_3: -2517993190881148421
+      ice_decor_30: -7262501724534240010
+      ice_decor_31: -4941697049066977210
+      ice_decor_32: 8020990233738134529
+      ice_decor_33: -7136487840808273634
+      ice_decor_34: -1443948820745333914
+      ice_decor_35: -5134470508564599230
+      ice_decor_36: 127849493513445027
+      ice_decor_37: 7713902381197231977
+      ice_decor_38: 4980702784315676601
+      ice_decor_39: 7623360228354201704
+      ice_decor_4: 5540963209497423641
+      ice_decor_40: 3242590081958751805
+      ice_decor_41: 4930582152612910366
+      ice_decor_42: -2680220306630378411
+      ice_decor_43: 256450593276218453
+      ice_decor_44: -5420172756870276042
+      ice_decor_45: -310229868233924381
+      ice_decor_46: -4182817414134887830
+      ice_decor_47: 5903766146512528863
+      ice_decor_48: 361382030274372549
+      ice_decor_49: 3935521154202929912
+      ice_decor_5: 2595094542495136568
+      ice_decor_6: -7193328177955904798
+      ice_decor_7: -7000734651771758114
+      ice_decor_8: -8883065849882274184
+      ice_decor_9: 7360598787159486815
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

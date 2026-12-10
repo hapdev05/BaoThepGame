@@ -1,0 +1,2899 @@
+fileFormatVersion: 2
+guid: 084dbea0ab10afe478a6568d0cab16c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1578393639089265235
+    second: mars_hazards_0
+  - first:
+      213: -3603166611818578338
+    second: mars_hazards_1
+  - first:
+      213: -7358705527347160039
+    second: mars_hazards_2
+  - first:
+      213: 156983767944680287
+    second: mars_hazards_3
+  - first:
+      213: -5256093589904895968
+    second: mars_hazards_4
+  - first:
+      213: 2064567708994991225
+    second: mars_hazards_5
+  - first:
+      213: -682095682369342823
+    second: mars_hazards_6
+  - first:
+      213: -5576832189231420599
+    second: mars_hazards_7
+  - first:
+      213: 4485440049827010537
+    second: mars_hazards_8
+  - first:
+      213: -1121298513602326015
+    second: mars_hazards_9
+  - first:
+      213: 8690249101939882843
+    second: mars_hazards_10
+  - first:
+      213: 4538000934927941598
+    second: mars_hazards_11
+  - first:
+      213: -5995774451517046226
+    second: mars_hazards_12
+  - first:
+      213: 4733702503047307538
+    second: mars_hazards_13
+  - first:
+      213: 1912369907445702832
+    second: mars_hazards_14
+  - first:
+      213: 7868981186882027523
+    second: mars_hazards_15
+  - first:
+      213: -1082504863513638874
+    second: mars_hazards_16
+  - first:
+      213: 3050122146268816549
+    second: mars_hazards_17
+  - first:
+      213: 8197216760106760083
+    second: mars_hazards_18
+  - first:
+      213: -7396857179967171726
+    second: mars_hazards_19
+  - first:
+      213: 5570333013133492823
+    second: mars_hazards_20
+  - first:
+      213: -3579264277878547050
+    second: mars_hazards_21
+  - first:
+      213: 5768386855835490849
+    second: mars_hazards_22
+  - first:
+      213: 3130012607467933132
+    second: mars_hazards_23
+  - first:
+      213: 2378336793906849197
+    second: mars_hazards_24
+  - first:
+      213: -1634975869342849025
+    second: mars_hazards_25
+  - first:
+      213: -5336735787339745479
+    second: mars_hazards_26
+  - first:
+      213: 1037143687584285766
+    second: mars_hazards_27
+  - first:
+      213: 2327883493499816628
+    second: mars_hazards_28
+  - first:
+      213: -4071580618456022417
+    second: mars_hazards_29
+  - first:
+      213: -8267834300293731359
+    second: mars_hazards_30
+  - first:
+      213: -7588288854057847245
+    second: mars_hazards_31
+  - first:
+      213: -2489733751716485076
+    second: mars_hazards_32
+  - first:
+      213: -5984537906516787167
+    second: mars_hazards_33
+  - first:
+      213: 1413575644764172807
+    second: mars_hazards_34
+  - first:
+      213: 7078172148144386016
+    second: mars_hazards_35
+  - first:
+      213: 1801081370375372123
+    second: mars_hazards_36
+  - first:
+      213: 6154939774431010887
+    second: mars_hazards_37
+  - first:
+      213: -233461730795360753
+    second: mars_hazards_38
+  - first:
+      213: 4380477463000576238
+    second: mars_hazards_39
+  - first:
+      213: 5233815875676785782
+    second: mars_hazards_40
+  - first:
+      213: 3074801157778522197
+    second: mars_hazards_41
+  - first:
+      213: 6329985614839619172
+    second: mars_hazards_42
+  - first:
+      213: -6719137794441789008
+    second: mars_hazards_43
+  - first:
+      213: 6244577217103634424
+    second: mars_hazards_44
+  - first:
+      213: 1010922069694587578
+    second: mars_hazards_45
+  - first:
+      213: 4311434351747163726
+    second: mars_hazards_46
+  - first:
+      213: 7206806716585476992
+    second: mars_hazards_47
+  - first:
+      213: 4943919230878033234
+    second: mars_hazards_48
+  - first:
+      213: 2614465076639841745
+    second: mars_hazards_49
+  - first:
+      213: -623508513089776447
+    second: mars_hazards_50
+  - first:
+      213: -75184959007577442
+    second: mars_hazards_51
+  - first:
+      213: -7989020415721299063
+    second: mars_hazards_52
+  - first:
+      213: -4867341745343743045
+    second: mars_hazards_53
+  - first:
+      213: 3389461582141678562
+    second: mars_hazards_54
+  - first:
+      213: 1341523000160072595
+    second: mars_hazards_55
+  - first:
+      213: -4042961854779035656
+    second: mars_hazards_56
+  - first:
+      213: 8021691251972764042
+    second: mars_hazards_57
+  - first:
+      213: 3584872466052669627
+    second: mars_hazards_58
+  - first:
+      213: -385461151769299926
+    second: mars_hazards_59
+  - first:
+      213: -4352864046019512389
+    second: mars_hazards_60
+  - first:
+      213: 8808866134759167962
+    second: mars_hazards_61
+  - first:
+      213: -4522130422425862393
+    second: mars_hazards_62
+  - first:
+      213: 5182717552310536978
+    second: mars_hazards_63
+  - first:
+      213: 997907251804673520
+    second: mars_hazards_64
+  - first:
+      213: -3874028971735640066
+    second: mars_hazards_65
+  - first:
+      213: 4266647671561180720
+    second: mars_hazards_66
+  - first:
+      213: -1250785351883877496
+    second: mars_hazards_67
+  - first:
+      213: 8022344701602575357
+    second: mars_hazards_68
+  - first:
+      213: -777715836299584624
+    second: mars_hazards_69
+  - first:
+      213: -1777844681667822410
+    second: mars_hazards_70
+  - first:
+      213: 6195140410043744294
+    second: mars_hazards_71
+  - first:
+      213: 8708374940323177903
+    second: mars_hazards_72
+  - first:
+      213: 1670706492468351882
+    second: mars_hazards_73
+  - first:
+      213: 4075169408938084516
+    second: mars_hazards_74
+  - first:
+      213: 4230120194722691519
+    second: mars_hazards_75
+  - first:
+      213: 8536234671750557209
+    second: mars_hazards_76
+  - first:
+      213: 2007043612540721066
+    second: mars_hazards_77
+  - first:
+      213: -8773404905722183928
+    second: mars_hazards_78
+  - first:
+      213: -6422352002483098587
+    second: mars_hazards_79
+  - first:
+      213: 6324682379747276219
+    second: mars_hazards_80
+  - first:
+      213: -373095860300112460
+    second: mars_hazards_81
+  - first:
+      213: -4751166284770851001
+    second: mars_hazards_82
+  - first:
+      213: 2923220418373923377
+    second: mars_hazards_83
+  - first:
+      213: 2585471420285082385
+    second: mars_hazards_84
+  - first:
+      213: -3141802577801508629
+    second: mars_hazards_85
+  - first:
+      213: 3738807207956790141
+    second: mars_hazards_86
+  - first:
+      213: -4625833442564269603
+    second: mars_hazards_87
+  - first:
+      213: 679106692663416188
+    second: mars_hazards_88
+  - first:
+      213: -917753104678880921
+    second: mars_hazards_89
+  - first:
+      213: 6811211800565285266
+    second: mars_hazards_90
+  - first:
+      213: 7093712384631726977
+    second: mars_hazards_91
+  - first:
+      213: 2919329747489622319
+    second: mars_hazards_92
+  - first:
+      213: 4808430087982404055
+    second: mars_hazards_93
+  - first:
+      213: -5357461017893803606
+    second: mars_hazards_94
+  - first:
+      213: -4549042106883046623
+    second: mars_hazards_95
+  - first:
+      213: 4203491662106106752
+    second: mars_hazards_96
+  - first:
+      213: -2689166572305042799
+    second: mars_hazards_97
+  - first:
+      213: -1536196218357595868
+    second: mars_hazards_98
+  - first:
+      213: -1319574830734077806
+    second: mars_hazards_99
+  - first:
+      213: 7560691290885999585
+    second: mars_hazards_100
+  - first:
+      213: -6470587805401324842
+    second: mars_hazards_101
+  - first:
+      213: -7733235921364067277
+    second: mars_hazards_102
+  - first:
+      213: 2576551098763257282
+    second: mars_hazards_103
+  - first:
+      213: -6810514876095103839
+    second: mars_hazards_104
+  - first:
+      213: -2127384503872321567
+    second: mars_hazards_105
+  - first:
+      213: -5771708461384492533
+    second: mars_hazards_106
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mars_hazards_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 316
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da52952195b681ae0800000000000000
+      internalID: -1578393639089265235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_1
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 317
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e71049e0bfefdc0800000000000000
+      internalID: -3603166611818578338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_2
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 316
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91cd4cb9f40a0e990800000000000000
+      internalID: -7358705527347160039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_3
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 316
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5358dbb7e7bd2200800000000000000
+      internalID: 156983767944680287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_4
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 317
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020d28b5aba9e07b0800000000000000
+      internalID: -5256093589904895968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_5
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 317
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974736d8461d6ac10800000000000000
+      internalID: 2064567708994991225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_6
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 316
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9923c8d3795b886f0800000000000000
+      internalID: -682095682369342823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_7
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 317
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ba5e4dbac1b92b0800000000000000
+      internalID: -5576832189231420599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_8
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 317
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7df3fd5fb7f3e30800000000000000
+      internalID: 4485440049827010537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_9
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 317
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1025f8951f85070f0800000000000000
+      internalID: -1121298513602326015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_10
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 317
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5bb8cae387f99870800000000000000
+      internalID: 8690249101939882843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_11
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 317
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf35c49ec73afe30800000000000000
+      internalID: 4538000934927941598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_12
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 271
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22c6ff37eabacca0800000000000000
+      internalID: -5995774451517046226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_13
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 270
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2112386a85d71b140800000000000000
+      internalID: 4733702503047307538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_14
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 270
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0a2747c4a1a8a10800000000000000
+      internalID: 1912369907445702832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_15
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 271
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300c554a2bc343d60800000000000000
+      internalID: 7868981186882027523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_16
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 271
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62803aedf8b2af0f0800000000000000
+      internalID: -1082504863513638874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_17
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 271
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4a7e98ee5345a20800000000000000
+      internalID: 3050122146268816549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_18
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 271
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397ba0d663d52c170800000000000000
+      internalID: 8197216760106760083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_19
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 271
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27352c5c595195990800000000000000
+      internalID: -7396857179967171726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_20
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 271
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7520470dc5ccd4d40800000000000000
+      internalID: 5570333013133492823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_21
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 271
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69dddcf5a16e35ec0800000000000000
+      internalID: -3579264277878547050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_22
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 271
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a5b1d784d6d0050800000000000000
+      internalID: 5768386855835490849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_23
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 271
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdce9a02e9007b20800000000000000
+      internalID: 3130012607467933132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_24
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 228
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da52f0d86bc810120800000000000000
+      internalID: 2378336793906849197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_25
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 227
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7eb7bfb166f49e0800000000000000
+      internalID: -1634975869342849025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_26
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 227
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937ff7f931b10f5b0800000000000000
+      internalID: -5336735787339745479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_27
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 227
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644008750bca46e00800000000000000
+      internalID: 1037143687584285766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_28
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 227
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba4d8424bd4e4020800000000000000
+      internalID: 2327883493499816628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_29
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 227
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62409aeff6de77c0800000000000000
+      internalID: -4071580618456022417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_30
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 228
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eba33d3280c24d80800000000000000
+      internalID: -8267834300293731359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_31
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 227
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33673d0ed7bf0b690800000000000000
+      internalID: -7588288854057847245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_32
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 228
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2863af0850b27dd0800000000000000
+      internalID: -2489733751716485076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_33
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 228
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12005314b76a2fca0800000000000000
+      internalID: -5984537906516787167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_34
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 228
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702ff493f870e9310800000000000000
+      internalID: 1413575644764172807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_35
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 228
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0efa5352118ba3260800000000000000
+      internalID: 7078172148144386016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_36
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 185
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d3cccb6f9bef810800000000000000
+      internalID: 1801081370375372123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_37
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 185
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74022e45d1dba6550800000000000000
+      internalID: 6154939774431010887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_38
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 185
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e6b43fac392ccf0800000000000000
+      internalID: -233461730795360753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_39
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 144
+        width: 30
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0f0c83b059acc30800000000000000
+      internalID: 4380477463000576238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_40
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 185
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67cc3891fcf32a840800000000000000
+      internalID: 5233815875676785782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_41
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 185
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550495cac53ebaa20800000000000000
+      internalID: 3074801157778522197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_42
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 185
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e19d50160a8d750800000000000000
+      internalID: 6329985614839619172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_43
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 184
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1456586c3d0c2a0800000000000000
+      internalID: -6719137794441789008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_44
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 185
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff95fdc4e139a650800000000000000
+      internalID: 6244577217103634424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_45
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 185
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2afbb2444870e00800000000000000
+      internalID: 1010922069694587578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_46
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 185
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e466e4033ba45db30800000000000000
+      internalID: 4311434351747163726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_47
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 185
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0830af28688b30460800000000000000
+      internalID: 7206806716585476992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_48
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 144
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25525b2b8545c9440800000000000000
+      internalID: 4943919230878033234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_49
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 144
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd38ca9222784420800000000000000
+      internalID: 2614465076639841745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_50
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 144
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c41ad29f4ad857f0800000000000000
+      internalID: -623508513089776447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_51
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 144
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9aa6e99da3e4fef0800000000000000
+      internalID: -75184959007577442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_52
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 144
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983a691724c412190800000000000000
+      internalID: -7989020415721299063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_53
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 144
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb3b5c887ab37cb0800000000000000
+      internalID: -4867341745343743045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_54
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 144
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3636fc959c90f20800000000000000
+      internalID: 3389461582141678562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_55
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 144
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393be8a9f0c0e9210800000000000000
+      internalID: 1341523000160072595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_56
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 144
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ffe0751d9384e7c0800000000000000
+      internalID: -4042961854779035656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_57
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 144
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81f1b361b5c25f60800000000000000
+      internalID: 8021691251972764042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_58
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 144
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0e520b38600c130800000000000000
+      internalID: 3584872466052669627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_59
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 109
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24f31eef1196aaf0800000000000000
+      internalID: -385461151769299926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_60
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 109
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7ff6d66358793c0800000000000000
+      internalID: -4352864046019512389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_61
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 109
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7d94404116f3a70800000000000000
+      internalID: 8808866134759167962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_62
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 109
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70fb15f075a2e31c0800000000000000
+      internalID: -4522130422425862393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_63
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 109
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21bc6a49726bce740800000000000000
+      internalID: 5182717552310536978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_64
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 109
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f59a9ebb5749dd00800000000000000
+      internalID: 997907251804673520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_65
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 109
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7102afc2fac3ac0800000000000000
+      internalID: -3874028971735640066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_66
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 109
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036d62d937d263b30800000000000000
+      internalID: 4266647671561180720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_67
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 109
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88313b2795154aee0800000000000000
+      internalID: -1250785351883877496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_68
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 109
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df332cc7008155f60800000000000000
+      internalID: 8022344701602575357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_69
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 109
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bda21419ff435f0800000000000000
+      internalID: -777715836299584624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_70
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 109
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc3f537ea3d357e0800000000000000
+      internalID: -1777844681667822410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_71
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 90
+        width: 30
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6204352316f89f550800000000000000
+      internalID: 6195140410043744294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_72
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 90
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa560e88edc5ad870800000000000000
+      internalID: 8708374940323177903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_73
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 78
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83d38ff3ba8f2710800000000000000
+      internalID: 1670706492468351882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_74
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 78
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a80b4b7cf8ed8830800000000000000
+      internalID: 4075169408938084516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_75
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 78
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9f6aba7e764ba30800000000000000
+      internalID: 4230120194722691519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_76
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 90
+        width: 29
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ea011053cc67670800000000000000
+      internalID: 8536234671750557209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_77
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 90
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7d43628837adb10800000000000000
+      internalID: 2007043612540721066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_78
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 77
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f72c3c8ba9e3680800000000000000
+      internalID: -8773404905722183928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_79
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 77
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ce97d71e83fd6a0800000000000000
+      internalID: -6422352002483098587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_80
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 76
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb532026d19c5c750800000000000000
+      internalID: 6324682379747276219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_81
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 77
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd94a3ba4f72daf0800000000000000
+      internalID: -373095860300112460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_82
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 77
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747cb6fcf67701eb0800000000000000
+      internalID: -4751166284770851001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_83
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 49
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132b85d8b7d519820800000000000000
+      internalID: 2923220418373923377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_84
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 49
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b540fee8071e320800000000000000
+      internalID: 2585471420285082385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_85
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 49
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be80cb393331664d0800000000000000
+      internalID: -3141802577801508629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_86
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 48
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b3fe9b859e2e330800000000000000
+      internalID: 3738807207956790141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_87
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 49
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd995d12efcbdcfb0800000000000000
+      internalID: -4625833442564269603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_88
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 49
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c751bcc50fbac6900800000000000000
+      internalID: 679106692663416188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_89
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 48
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7697a1ce96c7343f0800000000000000
+      internalID: -917753104678880921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_90
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 49
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29184a69b09468e50800000000000000
+      internalID: 6811211800565285266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_91
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 49
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18363c864dde17260800000000000000
+      internalID: 7093712384631726977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_92
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 49
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29895520fa838820800000000000000
+      internalID: 2919329747489622319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_93
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 49
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1dd7950b9fab240800000000000000
+      internalID: 4808430087982404055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_94
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 48
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9ef6ad69976a5b0800000000000000
+      internalID: -5357461017893803606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_95
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 48
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12301fe3e4e8ed0c0800000000000000
+      internalID: -4549042106883046623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_96
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 7
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b9628456dc55a30800000000000000
+      internalID: 4203491662106106752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_97
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 7
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19237e310492eaad0800000000000000
+      internalID: -2689166572305042799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_98
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 7
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4214f73bda55eaae0800000000000000
+      internalID: -1536196218357595868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_99
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 7
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2909c8fceadefade0800000000000000
+      internalID: -1319574830734077806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_100
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 7
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb46a9bba8fce860800000000000000
+      internalID: 7560691290885999585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_101
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 7
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d264137caad336a0800000000000000
+      internalID: -6470587805401324842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_102
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 7
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33cddc6e6e60ea490800000000000000
+      internalID: -7733235921364067277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_103
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 7
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c52d6bb29fb1c320800000000000000
+      internalID: 2576551098763257282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_104
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 7
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac76d8cdc03c71a0800000000000000
+      internalID: -6810514876095103839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_105
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 7
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7050aa0130a72e0800000000000000
+      internalID: -2127384503872321567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_hazards_106
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 7
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a9f04fbb5c6efa0800000000000000
+      internalID: -5771708461384492533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mars_hazards_0: -1578393639089265235
+      mars_hazards_1: -3603166611818578338
+      mars_hazards_10: 8690249101939882843
+      mars_hazards_100: 7560691290885999585
+      mars_hazards_101: -6470587805401324842
+      mars_hazards_102: -7733235921364067277
+      mars_hazards_103: 2576551098763257282
+      mars_hazards_104: -6810514876095103839
+      mars_hazards_105: -2127384503872321567
+      mars_hazards_106: -5771708461384492533
+      mars_hazards_11: 4538000934927941598
+      mars_hazards_12: -5995774451517046226
+      mars_hazards_13: 4733702503047307538
+      mars_hazards_14: 1912369907445702832
+      mars_hazards_15: 7868981186882027523
+      mars_hazards_16: -1082504863513638874
+      mars_hazards_17: 3050122146268816549
+      mars_hazards_18: 8197216760106760083
+      mars_hazards_19: -7396857179967171726
+      mars_hazards_2: -7358705527347160039
+      mars_hazards_20: 5570333013133492823
+      mars_hazards_21: -3579264277878547050
+      mars_hazards_22: 5768386855835490849
+      mars_hazards_23: 3130012607467933132
+      mars_hazards_24: 2378336793906849197
+      mars_hazards_25: -1634975869342849025
+      mars_hazards_26: -5336735787339745479
+      mars_hazards_27: 1037143687584285766
+      mars_hazards_28: 2327883493499816628
+      mars_hazards_29: -4071580618456022417
+      mars_hazards_3: 156983767944680287
+      mars_hazards_30: -8267834300293731359
+      mars_hazards_31: -7588288854057847245
+      mars_hazards_32: -2489733751716485076
+      mars_hazards_33: -5984537906516787167
+      mars_hazards_34: 1413575644764172807
+      mars_hazards_35: 7078172148144386016
+      mars_hazards_36: 1801081370375372123
+      mars_hazards_37: 6154939774431010887
+      mars_hazards_38: -233461730795360753
+      mars_hazards_39: 4380477463000576238
+      mars_hazards_4: -5256093589904895968
+      mars_hazards_40: 5233815875676785782
+      mars_hazards_41: 3074801157778522197
+      mars_hazards_42: 6329985614839619172
+      mars_hazards_43: -6719137794441789008
+      mars_hazards_44: 6244577217103634424
+      mars_hazards_45: 1010922069694587578
+      mars_hazards_46: 4311434351747163726
+      mars_hazards_47: 7206806716585476992
+      mars_hazards_48: 4943919230878033234
+      mars_hazards_49: 2614465076639841745
+      mars_hazards_5: 2064567708994991225
+      mars_hazards_50: -623508513089776447
+      mars_hazards_51: -75184959007577442
+      mars_hazards_52: -7989020415721299063
+      mars_hazards_53: -4867341745343743045
+      mars_hazards_54: 3389461582141678562
+      mars_hazards_55: 1341523000160072595
+      mars_hazards_56: -4042961854779035656
+      mars_hazards_57: 8021691251972764042
+      mars_hazards_58: 3584872466052669627
+      mars_hazards_59: -385461151769299926
+      mars_hazards_6: -682095682369342823
+      mars_hazards_60: -4352864046019512389
+      mars_hazards_61: 8808866134759167962
+      mars_hazards_62: -4522130422425862393
+      mars_hazards_63: 5182717552310536978
+      mars_hazards_64: 997907251804673520
+      mars_hazards_65: -3874028971735640066
+      mars_hazards_66: 4266647671561180720
+      mars_hazards_67: -1250785351883877496
+      mars_hazards_68: 8022344701602575357
+      mars_hazards_69: -777715836299584624
+      mars_hazards_7: -5576832189231420599
+      mars_hazards_70: -1777844681667822410
+      mars_hazards_71: 6195140410043744294
+      mars_hazards_72: 8708374940323177903
+      mars_hazards_73: 1670706492468351882
+      mars_hazards_74: 4075169408938084516
+      mars_hazards_75: 4230120194722691519
+      mars_hazards_76: 8536234671750557209
+      mars_hazards_77: 2007043612540721066
+      mars_hazards_78: -8773404905722183928
+      mars_hazards_79: -6422352002483098587
+      mars_hazards_8: 4485440049827010537
+      mars_hazards_80: 6324682379747276219
+      mars_hazards_81: -373095860300112460
+      mars_hazards_82: -4751166284770851001
+      mars_hazards_83: 2923220418373923377
+      mars_hazards_84: 2585471420285082385
+      mars_hazards_85: -3141802577801508629
+      mars_hazards_86: 3738807207956790141
+      mars_hazards_87: -4625833442564269603
+      mars_hazards_88: 679106692663416188
+      mars_hazards_89: -917753104678880921
+      mars_hazards_9: -1121298513602326015
+      mars_hazards_90: 6811211800565285266
+      mars_hazards_91: 7093712384631726977
+      mars_hazards_92: 2919329747489622319
+      mars_hazards_93: 4808430087982404055
+      mars_hazards_94: -5357461017893803606
+      mars_hazards_95: -4549042106883046623
+      mars_hazards_96: 4203491662106106752
+      mars_hazards_97: -2689166572305042799
+      mars_hazards_98: -1536196218357595868
+      mars_hazards_99: -1319574830734077806
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

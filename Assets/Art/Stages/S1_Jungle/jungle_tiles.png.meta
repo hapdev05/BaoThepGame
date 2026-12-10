@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: 7b4c02e95ac22bd4f95f12cba84a3626
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5356110455328139721
+    second: jungle_tiles_0
+  - first:
+      213: 8013445862682821587
+    second: jungle_tiles_1
+  - first:
+      213: -143163809843417961
+    second: jungle_tiles_2
+  - first:
+      213: 2846407204125274808
+    second: jungle_tiles_3
+  - first:
+      213: 4247918519743205424
+    second: jungle_tiles_4
+  - first:
+      213: -3279693432656836782
+    second: jungle_tiles_5
+  - first:
+      213: -1448492023656505706
+    second: jungle_tiles_6
+  - first:
+      213: 475101316935505160
+    second: jungle_tiles_7
+  - first:
+      213: -4837735831881865177
+    second: jungle_tiles_8
+  - first:
+      213: -6467342529382534995
+    second: jungle_tiles_9
+  - first:
+      213: 8367920012767529014
+    second: jungle_tiles_10
+  - first:
+      213: -8758706146254517013
+    second: jungle_tiles_11
+  - first:
+      213: -3125200459107509004
+    second: jungle_tiles_12
+  - first:
+      213: 249168183265683162
+    second: jungle_tiles_13
+  - first:
+      213: 5728061344128101223
+    second: jungle_tiles_14
+  - first:
+      213: 8890865366578196006
+    second: jungle_tiles_15
+  - first:
+      213: -8490900898908834034
+    second: jungle_tiles_16
+  - first:
+      213: -5042977122552913973
+    second: jungle_tiles_17
+  - first:
+      213: 6257075635022446788
+    second: jungle_tiles_18
+  - first:
+      213: -4303430237617381519
+    second: jungle_tiles_19
+  - first:
+      213: -7007129870808458496
+    second: jungle_tiles_20
+  - first:
+      213: 2061960753406623363
+    second: jungle_tiles_21
+  - first:
+      213: 6354065331629668755
+    second: jungle_tiles_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: jungle_tiles_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 168
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73619643be54ba5b0800000000000000
+      internalID: -5356110455328139721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_1
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 168
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d388081e8a753f60800000000000000
+      internalID: 8013445862682821587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 168
+        width: 50
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c67910641630ef0800000000000000
+      internalID: -143163809843417961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_3
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 168
+        width: 50
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2ffff6548708720800000000000000
+      internalID: 2846407204125274808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_4
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 168
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030d8142363a3fa30800000000000000
+      internalID: 4247918519743205424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_5
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 168
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257ce4613303c72d0800000000000000
+      internalID: -3279693432656836782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_6
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 168
+        width: 49
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e97fdcd2ce5ebe0800000000000000
+      internalID: -1448492023656505706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_7
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 168
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805d24c6126e79600800000000000000
+      internalID: 475101316935505160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_8
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 94
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728a08f64e8ecdcb0800000000000000
+      internalID: -4837735831881865177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_9
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 94
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0b0672c326f36a0800000000000000
+      internalID: -6467342529382534995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_10
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 94
+        width: 51
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63804ed9ae2d02470800000000000000
+      internalID: 8367920012767529014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_11
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 94
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec08746a23d27680800000000000000
+      internalID: -8758706146254517013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_12
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 94
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc520f8dbe01a4d0800000000000000
+      internalID: -3125200459107509004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_13
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 94
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad661ec7429357300800000000000000
+      internalID: 249168183265683162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_14
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 94
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76be664a1792e7f40800000000000000
+      internalID: 5728061344128101223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_15
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 94
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e67b0f1f2b26b70800000000000000
+      internalID: 8890865366578196006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_16
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 19
+        width: 48
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e077e718e924a2a80800000000000000
+      internalID: -8490900898908834034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_17
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 30
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcfdfcf960fb30ab0800000000000000
+      internalID: -5042977122552913973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_18
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 30
+        width: 52
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0c34e732995d650800000000000000
+      internalID: 6257075635022446788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_19
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 19
+        width: 48
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f142bdff42744c0800000000000000
+      internalID: -4303430237617381519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_20
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 19
+        width: 49
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00bde63028ca1ce90800000000000000
+      internalID: -7007129870808458496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_21
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 19
+        width: 104
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e3997616e8d9c10800000000000000
+      internalID: 2061960753406623363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jungle_tiles_22
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 19
+        width: 48
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399396bf0cc2e2850800000000000000
+      internalID: 6354065331629668755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      jungle_tiles_0: -5356110455328139721
+      jungle_tiles_1: 8013445862682821587
+      jungle_tiles_10: 8367920012767529014
+      jungle_tiles_11: -8758706146254517013
+      jungle_tiles_12: -3125200459107509004
+      jungle_tiles_13: 249168183265683162
+      jungle_tiles_14: 5728061344128101223
+      jungle_tiles_15: 8890865366578196006
+      jungle_tiles_16: -8490900898908834034
+      jungle_tiles_17: -5042977122552913973
+      jungle_tiles_18: 6257075635022446788
+      jungle_tiles_19: -4303430237617381519
+      jungle_tiles_2: -143163809843417961
+      jungle_tiles_20: -7007129870808458496
+      jungle_tiles_21: 2061960753406623363
+      jungle_tiles_22: 6354065331629668755
+      jungle_tiles_3: 2846407204125274808
+      jungle_tiles_4: 4247918519743205424
+      jungle_tiles_5: -3279693432656836782
+      jungle_tiles_6: -1448492023656505706
+      jungle_tiles_7: 475101316935505160
+      jungle_tiles_8: -4837735831881865177
+      jungle_tiles_9: -6467342529382534995
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

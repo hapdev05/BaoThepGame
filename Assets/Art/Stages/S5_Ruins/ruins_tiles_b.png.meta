@@ -1,0 +1,2873 @@
+fileFormatVersion: 2
+guid: daab33d0cd55fb84d8262a6e54a04d8b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5982021346606324124
+    second: ruins_tiles_b_0
+  - first:
+      213: -5851306397517978119
+    second: ruins_tiles_b_1
+  - first:
+      213: -5982403929483670213
+    second: ruins_tiles_b_2
+  - first:
+      213: 4133602271874693717
+    second: ruins_tiles_b_3
+  - first:
+      213: -8291952682367690252
+    second: ruins_tiles_b_4
+  - first:
+      213: 4877690919159328713
+    second: ruins_tiles_b_5
+  - first:
+      213: -5913112199484711562
+    second: ruins_tiles_b_6
+  - first:
+      213: -5167391251621777735
+    second: ruins_tiles_b_7
+  - first:
+      213: -3063699892297089866
+    second: ruins_tiles_b_8
+  - first:
+      213: 151603323972863249
+    second: ruins_tiles_b_9
+  - first:
+      213: 50792644565234212
+    second: ruins_tiles_b_10
+  - first:
+      213: 6081587941303479463
+    second: ruins_tiles_b_11
+  - first:
+      213: 5898510082027398843
+    second: ruins_tiles_b_12
+  - first:
+      213: 305919716681945647
+    second: ruins_tiles_b_13
+  - first:
+      213: -4660338823969003133
+    second: ruins_tiles_b_14
+  - first:
+      213: -5674499272907143846
+    second: ruins_tiles_b_15
+  - first:
+      213: 493159099725163694
+    second: ruins_tiles_b_16
+  - first:
+      213: 1243376382722056774
+    second: ruins_tiles_b_17
+  - first:
+      213: -7146746520628097333
+    second: ruins_tiles_b_18
+  - first:
+      213: 4586401678888886563
+    second: ruins_tiles_b_19
+  - first:
+      213: -508721738995575996
+    second: ruins_tiles_b_20
+  - first:
+      213: 293110756465444413
+    second: ruins_tiles_b_21
+  - first:
+      213: 5213106504115621721
+    second: ruins_tiles_b_22
+  - first:
+      213: 1370229436531411700
+    second: ruins_tiles_b_23
+  - first:
+      213: -7947477494899498339
+    second: ruins_tiles_b_24
+  - first:
+      213: -8276399287939373473
+    second: ruins_tiles_b_25
+  - first:
+      213: -1566757505679851037
+    second: ruins_tiles_b_26
+  - first:
+      213: -2601811541004826827
+    second: ruins_tiles_b_27
+  - first:
+      213: -3092616722876858200
+    second: ruins_tiles_b_28
+  - first:
+      213: 144350228989384057
+    second: ruins_tiles_b_29
+  - first:
+      213: -3729491045953676573
+    second: ruins_tiles_b_30
+  - first:
+      213: -5649364653807171106
+    second: ruins_tiles_b_31
+  - first:
+      213: -4818026437336839790
+    second: ruins_tiles_b_32
+  - first:
+      213: 916537497444197450
+    second: ruins_tiles_b_33
+  - first:
+      213: 2854946739802700591
+    second: ruins_tiles_b_34
+  - first:
+      213: -8162459004742821145
+    second: ruins_tiles_b_35
+  - first:
+      213: -3950412519552334104
+    second: ruins_tiles_b_36
+  - first:
+      213: -992090188992023093
+    second: ruins_tiles_b_37
+  - first:
+      213: 3688940339523840047
+    second: ruins_tiles_b_38
+  - first:
+      213: -28888758542821825
+    second: ruins_tiles_b_39
+  - first:
+      213: -4255277093993441582
+    second: ruins_tiles_b_40
+  - first:
+      213: -2948338724708599878
+    second: ruins_tiles_b_41
+  - first:
+      213: 1148664258436318835
+    second: ruins_tiles_b_42
+  - first:
+      213: 8108489951702025780
+    second: ruins_tiles_b_43
+  - first:
+      213: -5048411335323792058
+    second: ruins_tiles_b_44
+  - first:
+      213: -7465426452413049789
+    second: ruins_tiles_b_45
+  - first:
+      213: -3571575097445793841
+    second: ruins_tiles_b_46
+  - first:
+      213: -5372247621490823683
+    second: ruins_tiles_b_47
+  - first:
+      213: -2032114634499225638
+    second: ruins_tiles_b_48
+  - first:
+      213: 5812212401042249466
+    second: ruins_tiles_b_49
+  - first:
+      213: 7427815570088877574
+    second: ruins_tiles_b_50
+  - first:
+      213: 6832759340138263272
+    second: ruins_tiles_b_51
+  - first:
+      213: -5240872923860288204
+    second: ruins_tiles_b_52
+  - first:
+      213: 4627353035252046188
+    second: ruins_tiles_b_53
+  - first:
+      213: -6936601916199945143
+    second: ruins_tiles_b_54
+  - first:
+      213: -1681983897017178310
+    second: ruins_tiles_b_55
+  - first:
+      213: 2480060102483737348
+    second: ruins_tiles_b_56
+  - first:
+      213: 1996589577854584341
+    second: ruins_tiles_b_57
+  - first:
+      213: -8026281132070594896
+    second: ruins_tiles_b_58
+  - first:
+      213: 6562839361517238408
+    second: ruins_tiles_b_59
+  - first:
+      213: 8235889455588099826
+    second: ruins_tiles_b_60
+  - first:
+      213: 622853308184354844
+    second: ruins_tiles_b_61
+  - first:
+      213: -8655256890097917629
+    second: ruins_tiles_b_62
+  - first:
+      213: -3417817358264823499
+    second: ruins_tiles_b_63
+  - first:
+      213: 6956344422109150037
+    second: ruins_tiles_b_64
+  - first:
+      213: 560796203063170898
+    second: ruins_tiles_b_65
+  - first:
+      213: -6310994685396071649
+    second: ruins_tiles_b_66
+  - first:
+      213: -7783274320602622717
+    second: ruins_tiles_b_67
+  - first:
+      213: -456508584029152390
+    second: ruins_tiles_b_68
+  - first:
+      213: 73613243611429156
+    second: ruins_tiles_b_69
+  - first:
+      213: 780252370633572446
+    second: ruins_tiles_b_70
+  - first:
+      213: 250512038796181409
+    second: ruins_tiles_b_71
+  - first:
+      213: -3615438185237466339
+    second: ruins_tiles_b_72
+  - first:
+      213: -7041507701983954621
+    second: ruins_tiles_b_73
+  - first:
+      213: -5049544723244190367
+    second: ruins_tiles_b_74
+  - first:
+      213: 5960173607796424981
+    second: ruins_tiles_b_75
+  - first:
+      213: 1725186982639752589
+    second: ruins_tiles_b_76
+  - first:
+      213: -3915154139412970493
+    second: ruins_tiles_b_77
+  - first:
+      213: 8587532772307483494
+    second: ruins_tiles_b_78
+  - first:
+      213: -518819422487867938
+    second: ruins_tiles_b_79
+  - first:
+      213: -1258569083481579897
+    second: ruins_tiles_b_80
+  - first:
+      213: -3718254369183876772
+    second: ruins_tiles_b_81
+  - first:
+      213: -2063754030919490008
+    second: ruins_tiles_b_82
+  - first:
+      213: 760971191327637685
+    second: ruins_tiles_b_83
+  - first:
+      213: -172957936157730923
+    second: ruins_tiles_b_84
+  - first:
+      213: 4345663005137813355
+    second: ruins_tiles_b_85
+  - first:
+      213: -2215824844772160579
+    second: ruins_tiles_b_86
+  - first:
+      213: -2820205764964092478
+    second: ruins_tiles_b_87
+  - first:
+      213: 4140956411640020083
+    second: ruins_tiles_b_88
+  - first:
+      213: -7568016084875758234
+    second: ruins_tiles_b_89
+  - first:
+      213: 1548820634271310977
+    second: ruins_tiles_b_90
+  - first:
+      213: -7454150356215013112
+    second: ruins_tiles_b_91
+  - first:
+      213: -5282071386523039621
+    second: ruins_tiles_b_92
+  - first:
+      213: -1837294008753123187
+    second: ruins_tiles_b_93
+  - first:
+      213: 1617310079857800787
+    second: ruins_tiles_b_94
+  - first:
+      213: -1486220615310099453
+    second: ruins_tiles_b_95
+  - first:
+      213: 2281889813630944651
+    second: ruins_tiles_b_96
+  - first:
+      213: 1840351285989545717
+    second: ruins_tiles_b_97
+  - first:
+      213: 8268920749525536614
+    second: ruins_tiles_b_98
+  - first:
+      213: 5902058815392914872
+    second: ruins_tiles_b_99
+  - first:
+      213: 7413913255169754883
+    second: ruins_tiles_b_100
+  - first:
+      213: 5831133193332173749
+    second: ruins_tiles_b_101
+  - first:
+      213: -5346060995047439239
+    second: ruins_tiles_b_102
+  - first:
+      213: 7410691684214820652
+    second: ruins_tiles_b_103
+  - first:
+      213: 9212631195587535185
+    second: ruins_tiles_b_104
+  - first:
+      213: -644256241879328609
+    second: ruins_tiles_b_105
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ruins_tiles_b_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 320
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99164b78b8640350800000000000000
+      internalID: 5982021346606324124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 320
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f568ff35dbfbcea0800000000000000
+      internalID: -5851306397517978119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_2
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 320
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d8930825b3afca0800000000000000
+      internalID: -5982403929483670213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_3
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 320
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ab6d19d518d5930800000000000000
+      internalID: 4133602271874693717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_4
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 320
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f95021d7f01dec80800000000000000
+      internalID: -8291952682367690252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_5
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 320
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cfe3a04c0a01b340800000000000000
+      internalID: 4877690919159328713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_6
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 320
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d5fa898c760fda0800000000000000
+      internalID: -5913112199484711562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_7
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 320
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be6f9fd80db948b0800000000000000
+      internalID: -5167391251621777735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_8
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 320
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bcba3d1e2d8b75d0800000000000000
+      internalID: -3063699892297089866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_9
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 316
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115cb208b6a9a1200800000000000000
+      internalID: 151603323972863249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_10
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 316
+        width: 37
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422738024a374b000800000000000000
+      internalID: 50792644565234212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_11
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 321
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac61bfc204266450800000000000000
+      internalID: 6081587941303479463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_12
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 276
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6ad4ffaa7bbd150800000000000000
+      internalID: 5898510082027398843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_13
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 276
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f229d9a8c58de3400800000000000000
+      internalID: 305919716681945647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_14
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 277
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 389ad58f786235fb0800000000000000
+      internalID: -4660338823969003133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_15
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 277
+        width: 62
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a554820e9f02041b0800000000000000
+      internalID: -5674499272907143846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_16
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 277
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eacaedc969d08d600800000000000000
+      internalID: 493159099725163694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_17
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 277
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642224e7b3c514110800000000000000
+      internalID: 1243376382722056774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_18
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 274
+        width: 51
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce043297e7a1dc90800000000000000
+      internalID: -7146746520628097333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_19
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 274
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3216d63f60c26af30800000000000000
+      internalID: 4586401678888886563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_20
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 288
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44356a11648a0f8f0800000000000000
+      internalID: -508721738995575996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_21
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 280
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3608f61ea6511400800000000000000
+      internalID: 293110756465444413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_22
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 287
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f071acebca85840800000000000000
+      internalID: 5213106504115621721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_23
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 226
+        width: 62
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa0d39a968040310800000000000000
+      internalID: 1370229436531411700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_24
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 226
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92aa107353e4b190800000000000000
+      internalID: -7947477494899498339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_25
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 226
+        width: 40
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56e317a2b2542d80800000000000000
+      internalID: -8276399287939373473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_26
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 226
+        width: 86
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e186c08952c14ae0800000000000000
+      internalID: -1566757505679851037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_27
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 223
+        width: 18
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53745ed303284ebd0800000000000000
+      internalID: -2601811541004826827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_28
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 265
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a00e76d971d415d0800000000000000
+      internalID: -3092616722876858200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_29
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 267
+        width: 35
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 975982ab4c5d00200800000000000000
+      internalID: 144350228989384057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_30
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 224
+        width: 16
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea5ee447af2e3cc0800000000000000
+      internalID: -3729491045953676573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_31
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 224
+        width: 15
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed90d2b67cc6991b0800000000000000
+      internalID: -5649364653807171106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_32
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 216
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299c8147b7ee22db0800000000000000
+      internalID: -4818026437336839790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_33
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 215
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44ac767ff138bc00800000000000000
+      internalID: 916537497444197450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_34
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 206
+        width: 67
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b79960feece9720800000000000000
+      internalID: 2854946739802700591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_35
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 179
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea9d9028ce19be80800000000000000
+      internalID: -8162459004742821145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_36
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 180
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6c3df5eb05d29c0800000000000000
+      internalID: -3950412519552334104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_37
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 180
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5fafbba336b32f0800000000000000
+      internalID: -992090188992023093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_38
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 179
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f286de6a1bfb13330800000000000000
+      internalID: 3688940339523840047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_39
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 180
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f369d01c3dd599ff0800000000000000
+      internalID: -28888758542821825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_40
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 180
+        width: 97
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d61aa7470832f4c0800000000000000
+      internalID: -4255277093993441582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_41
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 180
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab737340d856517d0800000000000000
+      internalID: -2948338724708599878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_42
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 193
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376c842ae00e0ff00800000000000000
+      internalID: 1148664258436318835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_43
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 193
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436060486a4278070800000000000000
+      internalID: 8108489951702025780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_44
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 193
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d48fd53a070f9b0800000000000000
+      internalID: -5048411335323792058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_45
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 193
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3449d1fe13a756890800000000000000
+      internalID: -7465426452413049789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_46
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 159
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcfbc143f573f6ec0800000000000000
+      internalID: -3571575097445793841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_47
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 160
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd2a9b6041f175b0800000000000000
+      internalID: -5372247621490823683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_48
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 138
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad70dcba18a7cc3e0800000000000000
+      internalID: -2032114634499225638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_49
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 142
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af65e33626029a050800000000000000
+      internalID: 5812212401042249466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_50
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 139
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e534028e6e41760800000000000000
+      internalID: 7427815570088877574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_51
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 141
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e27ca81b66d2de50800000000000000
+      internalID: 6832759340138263272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_52
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 142
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d3854d7dda447b0800000000000000
+      internalID: -5240872923860288204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_53
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 141
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69168c9119a73040800000000000000
+      internalID: 4627353035252046188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_54
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 143
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94cbb941f4d3cbf90800000000000000
+      internalID: -6936601916199945143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_55
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 140
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a372d54ae8468a8e0800000000000000
+      internalID: -1681983897017178310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_56
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 143
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b7926f581fa6220800000000000000
+      internalID: 2480060102483737348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_57
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 141
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516054684af45bb10800000000000000
+      internalID: 1996589577854584341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_58
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 159
+        width: 40
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6138fd5dbec9090800000000000000
+      internalID: -8026281132070594896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_59
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 159
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888bf2db0a3e31b50800000000000000
+      internalID: 6562839361517238408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_60
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 105
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6c6b103d1cb4270800000000000000
+      internalID: 8235889455588099826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_61
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 103
+        width: 10
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c106185a8c1d4a800800000000000000
+      internalID: 622853308184354844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_62
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 98
+        width: 14
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34126f947b952e780800000000000000
+      internalID: -8655256890097917629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_63
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 100
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531167598397190d0800000000000000
+      internalID: -3417817358264823499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_64
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 100
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55bf5174566e98060800000000000000
+      internalID: 6956344422109150037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_65
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 100
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257d7faec2958c700800000000000000
+      internalID: 560796203063170898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_66
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 102
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1bc69d45c7da68a0800000000000000
+      internalID: -6310994685396071649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_67
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 99
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3059f033e314cf390800000000000000
+      internalID: -7783274320602622717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_68
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 100
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b960c8cd72aa9f0800000000000000
+      internalID: -456508584029152390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_69
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 100
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4293934ead6850100800000000000000
+      internalID: 73613243611429156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_70
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 100
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5045caa56304da00800000000000000
+      internalID: 780252370633572446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_71
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 98
+        width: 91
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afb76c3f5ff97300800000000000000
+      internalID: 250512038796181409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_72
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 123
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13b98d302263ddc0800000000000000
+      internalID: -3615438185237466339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_73
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 103
+        width: 31
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349b1147d0a874e90800000000000000
+      internalID: -7041507701983954621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_74
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 98
+        width: 12
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165f49de3d96ce9b0800000000000000
+      internalID: -5049544723244190367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_75
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 98
+        width: 15
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5114d54615ac6b250800000000000000
+      internalID: 5960173607796424981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_76
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 99
+        width: 40
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85de579b6811f710800000000000000
+      internalID: 1725186982639752589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_77
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 59
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304c367bd049aa9c0800000000000000
+      internalID: -3915154139412970493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_78
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 59
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66bb966ce8b0d2770800000000000000
+      internalID: 8587532772307483494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_79
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 60
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd890ceb78ccc8f0800000000000000
+      internalID: -518819422487867938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_80
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 60
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e9ac5361aa88ee0800000000000000
+      internalID: -1258569083481579897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_81
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 60
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c593044f95b166cc0800000000000000
+      internalID: -3718254369183876772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_82
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 60
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8266343a4a21c53e0800000000000000
+      internalID: -2063754030919490008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_83
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 59
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0c36744438f8a00800000000000000
+      internalID: 760971191327637685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_84
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 60
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597db366ca7899df0800000000000000
+      internalID: -172957936157730923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_85
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 59
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6fbbc69a75ee4c30800000000000000
+      internalID: 4345663005137813355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_86
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 60
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbceda2b0fcf31e0800000000000000
+      internalID: -2215824844772160579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_87
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 60
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c57ec18ccd9cd8d0800000000000000
+      internalID: -2820205764964092478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_88
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 60
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37cfd2aaae1a77930800000000000000
+      internalID: 4140956411640020083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_89
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 59
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665b986c77109f690800000000000000
+      internalID: -7568016084875758234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_90
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 59
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184698e29248e7510800000000000000
+      internalID: 1548820634271310977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_91
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 59
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801e37baeb98d8890800000000000000
+      internalID: -7454150356215013112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_92
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 59
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b780a004f0052b6b0800000000000000
+      internalID: -5282071386523039621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_93
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 11
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80115c55de9086e0800000000000000
+      internalID: -1837294008753123187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_94
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 11
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3563591e2f6d17610800000000000000
+      internalID: 1617310079857800787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_95
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 11
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c34968932ef5be0800000000000000
+      internalID: -1486220615310099453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_96
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 12
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b850e0e02b6eaaf10800000000000000
+      internalID: 2281889813630944651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_97
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 11
+        width: 17
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f617577ebd3a8910800000000000000
+      internalID: 1840351285989545717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_98
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 11
+        width: 19
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f835f6c9b11c270800000000000000
+      internalID: 8268920749525536614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_99
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 11
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd15fed83358e150800000000000000
+      internalID: 5902058815392914872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_100
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 11
+        width: 17
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30704f133d283e660800000000000000
+      internalID: 7413913255169754883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_101
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 11
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbad82aeb85ce050800000000000000
+      internalID: 5831133193332173749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_102
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 11
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97440a289d9fec5b0800000000000000
+      internalID: -5346060995047439239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_103
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 12
+        width: 19
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2fc091c2d018d660800000000000000
+      internalID: 7410691684214820652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_104
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 11
+        width: 65
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1516da30347d9df70800000000000000
+      internalID: 9212631195587535185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruins_tiles_b_105
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 11
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9854768c542f07f0800000000000000
+      internalID: -644256241879328609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ruins_tiles_b_0: 5982021346606324124
+      ruins_tiles_b_1: -5851306397517978119
+      ruins_tiles_b_10: 50792644565234212
+      ruins_tiles_b_100: 7413913255169754883
+      ruins_tiles_b_101: 5831133193332173749
+      ruins_tiles_b_102: -5346060995047439239
+      ruins_tiles_b_103: 7410691684214820652
+      ruins_tiles_b_104: 9212631195587535185
+      ruins_tiles_b_105: -644256241879328609
+      ruins_tiles_b_11: 6081587941303479463
+      ruins_tiles_b_12: 5898510082027398843
+      ruins_tiles_b_13: 305919716681945647
+      ruins_tiles_b_14: -4660338823969003133
+      ruins_tiles_b_15: -5674499272907143846
+      ruins_tiles_b_16: 493159099725163694
+      ruins_tiles_b_17: 1243376382722056774
+      ruins_tiles_b_18: -7146746520628097333
+      ruins_tiles_b_19: 4586401678888886563
+      ruins_tiles_b_2: -5982403929483670213
+      ruins_tiles_b_20: -508721738995575996
+      ruins_tiles_b_21: 293110756465444413
+      ruins_tiles_b_22: 5213106504115621721
+      ruins_tiles_b_23: 1370229436531411700
+      ruins_tiles_b_24: -7947477494899498339
+      ruins_tiles_b_25: -8276399287939373473
+      ruins_tiles_b_26: -1566757505679851037
+      ruins_tiles_b_27: -2601811541004826827
+      ruins_tiles_b_28: -3092616722876858200
+      ruins_tiles_b_29: 144350228989384057
+      ruins_tiles_b_3: 4133602271874693717
+      ruins_tiles_b_30: -3729491045953676573
+      ruins_tiles_b_31: -5649364653807171106
+      ruins_tiles_b_32: -4818026437336839790
+      ruins_tiles_b_33: 916537497444197450
+      ruins_tiles_b_34: 2854946739802700591
+      ruins_tiles_b_35: -8162459004742821145
+      ruins_tiles_b_36: -3950412519552334104
+      ruins_tiles_b_37: -992090188992023093
+      ruins_tiles_b_38: 3688940339523840047
+      ruins_tiles_b_39: -28888758542821825
+      ruins_tiles_b_4: -8291952682367690252
+      ruins_tiles_b_40: -4255277093993441582
+      ruins_tiles_b_41: -2948338724708599878
+      ruins_tiles_b_42: 1148664258436318835
+      ruins_tiles_b_43: 8108489951702025780
+      ruins_tiles_b_44: -5048411335323792058
+      ruins_tiles_b_45: -7465426452413049789
+      ruins_tiles_b_46: -3571575097445793841
+      ruins_tiles_b_47: -5372247621490823683
+      ruins_tiles_b_48: -2032114634499225638
+      ruins_tiles_b_49: 5812212401042249466
+      ruins_tiles_b_5: 4877690919159328713
+      ruins_tiles_b_50: 7427815570088877574
+      ruins_tiles_b_51: 6832759340138263272
+      ruins_tiles_b_52: -5240872923860288204
+      ruins_tiles_b_53: 4627353035252046188
+      ruins_tiles_b_54: -6936601916199945143
+      ruins_tiles_b_55: -1681983897017178310
+      ruins_tiles_b_56: 2480060102483737348
+      ruins_tiles_b_57: 1996589577854584341
+      ruins_tiles_b_58: -8026281132070594896
+      ruins_tiles_b_59: 6562839361517238408
+      ruins_tiles_b_6: -5913112199484711562
+      ruins_tiles_b_60: 8235889455588099826
+      ruins_tiles_b_61: 622853308184354844
+      ruins_tiles_b_62: -8655256890097917629
+      ruins_tiles_b_63: -3417817358264823499
+      ruins_tiles_b_64: 6956344422109150037
+      ruins_tiles_b_65: 560796203063170898
+      ruins_tiles_b_66: -6310994685396071649
+      ruins_tiles_b_67: -7783274320602622717
+      ruins_tiles_b_68: -456508584029152390
+      ruins_tiles_b_69: 73613243611429156
+      ruins_tiles_b_7: -5167391251621777735
+      ruins_tiles_b_70: 780252370633572446
+      ruins_tiles_b_71: 250512038796181409
+      ruins_tiles_b_72: -3615438185237466339
+      ruins_tiles_b_73: -7041507701983954621
+      ruins_tiles_b_74: -5049544723244190367
+      ruins_tiles_b_75: 5960173607796424981
+      ruins_tiles_b_76: 1725186982639752589
+      ruins_tiles_b_77: -3915154139412970493
+      ruins_tiles_b_78: 8587532772307483494
+      ruins_tiles_b_79: -518819422487867938
+      ruins_tiles_b_8: -3063699892297089866
+      ruins_tiles_b_80: -1258569083481579897
+      ruins_tiles_b_81: -3718254369183876772
+      ruins_tiles_b_82: -2063754030919490008
+      ruins_tiles_b_83: 760971191327637685
+      ruins_tiles_b_84: -172957936157730923
+      ruins_tiles_b_85: 4345663005137813355
+      ruins_tiles_b_86: -2215824844772160579
+      ruins_tiles_b_87: -2820205764964092478
+      ruins_tiles_b_88: 4140956411640020083
+      ruins_tiles_b_89: -7568016084875758234
+      ruins_tiles_b_9: 151603323972863249
+      ruins_tiles_b_90: 1548820634271310977
+      ruins_tiles_b_91: -7454150356215013112
+      ruins_tiles_b_92: -5282071386523039621
+      ruins_tiles_b_93: -1837294008753123187
+      ruins_tiles_b_94: 1617310079857800787
+      ruins_tiles_b_95: -1486220615310099453
+      ruins_tiles_b_96: 2281889813630944651
+      ruins_tiles_b_97: 1840351285989545717
+      ruins_tiles_b_98: 8268920749525536614
+      ruins_tiles_b_99: 5902058815392914872
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

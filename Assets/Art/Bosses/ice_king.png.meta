@@ -1,0 +1,1547 @@
+fileFormatVersion: 2
+guid: 1641170ae2c41854db149233ad7b9d2e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7400494701107386450
+    second: ice_king_0
+  - first:
+      213: 1417447646737875178
+    second: ice_king_1
+  - first:
+      213: -1491217103481772108
+    second: ice_king_2
+  - first:
+      213: 4813408549803273875
+    second: ice_king_3
+  - first:
+      213: 2954894094230173458
+    second: ice_king_4
+  - first:
+      213: -4349370418316062463
+    second: ice_king_5
+  - first:
+      213: -2191801706519912756
+    second: ice_king_6
+  - first:
+      213: 2951758332292741154
+    second: ice_king_7
+  - first:
+      213: -8142607734160983508
+    second: ice_king_8
+  - first:
+      213: 243409256700598286
+    second: ice_king_9
+  - first:
+      213: 7281807277590037582
+    second: ice_king_10
+  - first:
+      213: 8994237655183530183
+    second: ice_king_11
+  - first:
+      213: -2234932415455173265
+    second: ice_king_12
+  - first:
+      213: -6551244914980550926
+    second: ice_king_13
+  - first:
+      213: -4236955293421927968
+    second: ice_king_14
+  - first:
+      213: -2094444937022286912
+    second: ice_king_15
+  - first:
+      213: 6512942195759482857
+    second: ice_king_16
+  - first:
+      213: -902456366432454359
+    second: ice_king_17
+  - first:
+      213: -7717202056385605729
+    second: ice_king_18
+  - first:
+      213: -5620877196735419803
+    second: ice_king_19
+  - first:
+      213: 5326641897087796136
+    second: ice_king_20
+  - first:
+      213: -8159240562405550080
+    second: ice_king_21
+  - first:
+      213: -6873363113848477966
+    second: ice_king_22
+  - first:
+      213: -6698978593010050801
+    second: ice_king_23
+  - first:
+      213: -7482677404890745018
+    second: ice_king_24
+  - first:
+      213: 3546340234056186686
+    second: ice_king_25
+  - first:
+      213: 4777359002004472631
+    second: ice_king_26
+  - first:
+      213: 8567343349081094331
+    second: ice_king_27
+  - first:
+      213: 6398255993643728281
+    second: ice_king_28
+  - first:
+      213: -6006767686565818008
+    second: ice_king_29
+  - first:
+      213: -8027099270696725824
+    second: ice_king_30
+  - first:
+      213: -6773750549641016348
+    second: ice_king_31
+  - first:
+      213: -8379766567143012612
+    second: ice_king_32
+  - first:
+      213: -3297617812262740828
+    second: ice_king_33
+  - first:
+      213: -4557311883883170628
+    second: ice_king_34
+  - first:
+      213: 6092368681388164528
+    second: ice_king_35
+  - first:
+      213: 119174644339635693
+    second: ice_king_36
+  - first:
+      213: 7335329704506517762
+    second: ice_king_37
+  - first:
+      213: -6011913251502960901
+    second: ice_king_38
+  - first:
+      213: -1750061153018543590
+    second: ice_king_39
+  - first:
+      213: -9018568064944418032
+    second: ice_king_40
+  - first:
+      213: -6857366804332216757
+    second: ice_king_41
+  - first:
+      213: -2529245237304003764
+    second: ice_king_42
+  - first:
+      213: -6604274566669101743
+    second: ice_king_43
+  - first:
+      213: 2347880372071679401
+    second: ice_king_44
+  - first:
+      213: 7085572341321894737
+    second: ice_king_45
+  - first:
+      213: 255275498955405640
+    second: ice_king_46
+  - first:
+      213: 1196769169144663214
+    second: ice_king_47
+  - first:
+      213: -2920463915207707504
+    second: ice_king_48
+  - first:
+      213: -8346173501816131603
+    second: ice_king_49
+  - first:
+      213: 517308780160694859
+    second: ice_king_50
+  - first:
+      213: -2303222803139139098
+    second: ice_king_51
+  - first:
+      213: -3695351648691679218
+    second: ice_king_52
+  - first:
+      213: 5006500789691135377
+    second: ice_king_53
+  - first:
+      213: -5069223599687243936
+    second: ice_king_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ice_king_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 320
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2589aad98b6d3b660800000000000000
+      internalID: 7400494701107386450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_1
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 320
+        width: 60
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0468fef19cba310800000000000000
+      internalID: 1417447646737875178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_2
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 320
+        width: 48
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b76bf7f1f12e4be0800000000000000
+      internalID: -1491217103481772108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_3
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 320
+        width: 57
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e2ad1d299acc240800000000000000
+      internalID: 4813408549803273875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_4
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 321
+        width: 51
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2173d73e584e10920800000000000000
+      internalID: 2954894094230173458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_5
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 322
+        width: 58
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101dda306aee3a3c0800000000000000
+      internalID: -4349370418316062463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_6
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 322
+        width: 58
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce19c8e5f72591e0800000000000000
+      internalID: -2191801706519912756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_7
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 322
+        width: 39
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228bb1b6090c6f820800000000000000
+      internalID: 2951758332292741154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_8
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 321
+        width: 36
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a7cfb3865affe80800000000000000
+      internalID: -8142607734160983508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_9
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 248
+        width: 49
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e085ea8ed63c06300800000000000000
+      internalID: 243409256700598286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_10
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 249
+        width: 58
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44cb97632d2e0560800000000000000
+      internalID: 7281807277590037582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_11
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 249
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c818ae6e73f1dc70800000000000000
+      internalID: 8994237655183530183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_12
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 249
+        width: 49
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65e9cf2fccebf0e0800000000000000
+      internalID: -2234932415455173265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_13
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 249
+        width: 49
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f60006b57d4515a0800000000000000
+      internalID: -6551244914980550926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_14
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 247
+        width: 57
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e10066eb9f4335c0800000000000000
+      internalID: -4236955293421927968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_15
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 247
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3db273d690fe2e0800000000000000
+      internalID: -2094444937022286912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_16
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 247
+        width: 59
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e785e48b6e926a50800000000000000
+      internalID: 6512942195759482857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_17
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 247
+        width: 44
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929f08557b4d973f0800000000000000
+      internalID: -902456366432454359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_18
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 247
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9fc8310e9df6e490800000000000000
+      internalID: -7717202056385605729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_19
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 168
+        width: 118
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56aed7268f1aef1b0800000000000000
+      internalID: -5620877196735419803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_20
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 166
+        width: 61
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a381a965980ce940800000000000000
+      internalID: 5326641897087796136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_21
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 158
+        width: 98
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008dbd020fd84ce80800000000000000
+      internalID: -8159240562405550080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_22
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 161
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6e9c22aa8ec90a0800000000000000
+      internalID: -6873363113848477966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_23
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 150
+        width: 67
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0990bd56727803a0800000000000000
+      internalID: -6698978593010050801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_24
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 216
+        width: 4
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64735a09b80382890800000000000000
+      internalID: -7482677404890745018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_25
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 150
+        width: 79
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b389f47a1273130800000000000000
+      internalID: 3546340234056186686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_26
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 163
+        width: 60
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733cdf663b69c4240800000000000000
+      internalID: 4777359002004472631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_27
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 179
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8b8ce526155e670800000000000000
+      internalID: 8567343349081094331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_28
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 94
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99df5234deb2bc850800000000000000
+      internalID: 6398255993643728281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_29
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 91
+        width: 55
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86113f14d9ca3aca0800000000000000
+      internalID: -6006767686565818008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_30
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 91
+        width: 49
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c213512eb30a9090800000000000000
+      internalID: -8027099270696725824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_31
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 91
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb4a8393cdcef1a0800000000000000
+      internalID: -6773750549641016348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_32
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 91
+        width: 69
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf60fb084b615bb80800000000000000
+      internalID: -8379766567143012612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_33
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 90
+        width: 74
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac141f32128c32d0800000000000000
+      internalID: -3297617812262740828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_34
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 86
+        width: 69
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb43a7ebcfc21c0c0800000000000000
+      internalID: -4557311883883170628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_35
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 82
+        width: 64
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b54bd679017c8450800000000000000
+      internalID: 6092368681388164528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_36
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 11
+        width: 77
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5f81625b467a100800000000000000
+      internalID: 119174644339635693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_37
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 18
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2096b7380835cc560800000000000000
+      internalID: 7335329704506517762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_38
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 16
+        width: 60
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfec3bf00c4619ca0800000000000000
+      internalID: -6011913251502960901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_39
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 15
+        width: 88
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a128e1f47a886b7e0800000000000000
+      internalID: -1750061153018543590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_40
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 66
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0135e4a902c97d280800000000000000
+      internalID: -9018568064944418032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_41
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 70
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ef83d293db5d0a0800000000000000
+      internalID: -6857366804332216757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_42
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 50
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4375a07bd056ecd0800000000000000
+      internalID: -2529245237304003764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_43
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 56
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1559a86c547e854a0800000000000000
+      internalID: -6604274566669101743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_44
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 57
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5c17042c8559020800000000000000
+      internalID: 2347880372071679401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_45
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 48
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b03d2e082055260800000000000000
+      internalID: 7085572341321894737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_46
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 42
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849f81bb6bbea8300800000000000000
+      internalID: 255275498955405640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_47
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 51
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eacc105f737cb9010800000000000000
+      internalID: 1196769169144663214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_48
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 42
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094b2bada8d6877d0800000000000000
+      internalID: -2920463915207707504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_49
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 20
+        width: 67
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: defa8768b6f6c2c80800000000000000
+      internalID: -8346173501816131603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_50
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 20
+        width: 46
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a3ba04899dd2700800000000000000
+      internalID: 517308780160694859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_51
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 19
+        width: 51
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9ef44401f4900e0800000000000000
+      internalID: -2303222803139139098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_52
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 22
+        width: 5
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00149b114977bcc0800000000000000
+      internalID: -3695351648691679218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_53
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 22
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195b04151f9aa7540800000000000000
+      internalID: 5006500789691135377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_king_54
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 26
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0676d957eff76a9b0800000000000000
+      internalID: -5069223599687243936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ice_king_0: 7400494701107386450
+      ice_king_1: 1417447646737875178
+      ice_king_10: 7281807277590037582
+      ice_king_11: 8994237655183530183
+      ice_king_12: -2234932415455173265
+      ice_king_13: -6551244914980550926
+      ice_king_14: -4236955293421927968
+      ice_king_15: -2094444937022286912
+      ice_king_16: 6512942195759482857
+      ice_king_17: -902456366432454359
+      ice_king_18: -7717202056385605729
+      ice_king_19: -5620877196735419803
+      ice_king_2: -1491217103481772108
+      ice_king_20: 5326641897087796136
+      ice_king_21: -8159240562405550080
+      ice_king_22: -6873363113848477966
+      ice_king_23: -6698978593010050801
+      ice_king_24: -7482677404890745018
+      ice_king_25: 3546340234056186686
+      ice_king_26: 4777359002004472631
+      ice_king_27: 8567343349081094331
+      ice_king_28: 6398255993643728281
+      ice_king_29: -6006767686565818008
+      ice_king_3: 4813408549803273875
+      ice_king_30: -8027099270696725824
+      ice_king_31: -6773750549641016348
+      ice_king_32: -8379766567143012612
+      ice_king_33: -3297617812262740828
+      ice_king_34: -4557311883883170628
+      ice_king_35: 6092368681388164528
+      ice_king_36: 119174644339635693
+      ice_king_37: 7335329704506517762
+      ice_king_38: -6011913251502960901
+      ice_king_39: -1750061153018543590
+      ice_king_4: 2954894094230173458
+      ice_king_40: -9018568064944418032
+      ice_king_41: -6857366804332216757
+      ice_king_42: -2529245237304003764
+      ice_king_43: -6604274566669101743
+      ice_king_44: 2347880372071679401
+      ice_king_45: 7085572341321894737
+      ice_king_46: 255275498955405640
+      ice_king_47: 1196769169144663214
+      ice_king_48: -2920463915207707504
+      ice_king_49: -8346173501816131603
+      ice_king_5: -4349370418316062463
+      ice_king_50: 517308780160694859
+      ice_king_51: -2303222803139139098
+      ice_king_52: -3695351648691679218
+      ice_king_53: 5006500789691135377
+      ice_king_54: -5069223599687243936
+      ice_king_6: -2191801706519912756
+      ice_king_7: 2951758332292741154
+      ice_king_8: -8142607734160983508
+      ice_king_9: 243409256700598286
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

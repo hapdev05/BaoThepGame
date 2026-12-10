@@ -1,0 +1,2587 @@
+fileFormatVersion: 2
+guid: adb63ef510e840b4b880c788cfce9751
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3400629552456204854
+    second: mars_sky_decor_0
+  - first:
+      213: -2014823198074235984
+    second: mars_sky_decor_1
+  - first:
+      213: -2722693251727245276
+    second: mars_sky_decor_2
+  - first:
+      213: -1591991590100552815
+    second: mars_sky_decor_3
+  - first:
+      213: 4094041348792961919
+    second: mars_sky_decor_4
+  - first:
+      213: -71109811356282707
+    second: mars_sky_decor_5
+  - first:
+      213: 2021803602568923269
+    second: mars_sky_decor_6
+  - first:
+      213: 2474070911496913004
+    second: mars_sky_decor_7
+  - first:
+      213: 6462571646150440472
+    second: mars_sky_decor_8
+  - first:
+      213: -2031116746566786841
+    second: mars_sky_decor_9
+  - first:
+      213: 5312428638512911453
+    second: mars_sky_decor_10
+  - first:
+      213: -5374056617482097716
+    second: mars_sky_decor_11
+  - first:
+      213: 5861541963884434316
+    second: mars_sky_decor_12
+  - first:
+      213: -1996000643657895526
+    second: mars_sky_decor_13
+  - first:
+      213: 6061271496223706501
+    second: mars_sky_decor_14
+  - first:
+      213: -5407080719439758513
+    second: mars_sky_decor_15
+  - first:
+      213: 4837244877072306753
+    second: mars_sky_decor_16
+  - first:
+      213: -6189369881348237852
+    second: mars_sky_decor_17
+  - first:
+      213: -8127032785260058338
+    second: mars_sky_decor_18
+  - first:
+      213: 5870709742390815544
+    second: mars_sky_decor_19
+  - first:
+      213: -507350590241009808
+    second: mars_sky_decor_20
+  - first:
+      213: -5730493427345710853
+    second: mars_sky_decor_21
+  - first:
+      213: 4092663291029612268
+    second: mars_sky_decor_22
+  - first:
+      213: 2273244069397482606
+    second: mars_sky_decor_23
+  - first:
+      213: 3850030335011771817
+    second: mars_sky_decor_24
+  - first:
+      213: 8830441447799357436
+    second: mars_sky_decor_25
+  - first:
+      213: -1126973685183777082
+    second: mars_sky_decor_26
+  - first:
+      213: 8283642208027527190
+    second: mars_sky_decor_27
+  - first:
+      213: 7716801972096603080
+    second: mars_sky_decor_28
+  - first:
+      213: -1402822186689055431
+    second: mars_sky_decor_29
+  - first:
+      213: 7379630796354151936
+    second: mars_sky_decor_30
+  - first:
+      213: -7027927741914175770
+    second: mars_sky_decor_31
+  - first:
+      213: -1108497637903655852
+    second: mars_sky_decor_32
+  - first:
+      213: 5859479464925358538
+    second: mars_sky_decor_33
+  - first:
+      213: -6428266293707696775
+    second: mars_sky_decor_34
+  - first:
+      213: 2817939661081717572
+    second: mars_sky_decor_35
+  - first:
+      213: -7059139216584874642
+    second: mars_sky_decor_36
+  - first:
+      213: 3749057898312333454
+    second: mars_sky_decor_37
+  - first:
+      213: 4073968956724765766
+    second: mars_sky_decor_38
+  - first:
+      213: -2998673514965942437
+    second: mars_sky_decor_39
+  - first:
+      213: 3629299472074437946
+    second: mars_sky_decor_40
+  - first:
+      213: -1761267572751359490
+    second: mars_sky_decor_41
+  - first:
+      213: 3743373208322247264
+    second: mars_sky_decor_42
+  - first:
+      213: 1380761792563732388
+    second: mars_sky_decor_43
+  - first:
+      213: 6243600792662811480
+    second: mars_sky_decor_44
+  - first:
+      213: -717949060945940003
+    second: mars_sky_decor_45
+  - first:
+      213: 6487556199513480886
+    second: mars_sky_decor_46
+  - first:
+      213: 740458763834871600
+    second: mars_sky_decor_47
+  - first:
+      213: -2967121442296871867
+    second: mars_sky_decor_48
+  - first:
+      213: -8448298496228305267
+    second: mars_sky_decor_49
+  - first:
+      213: 1006627053846063657
+    second: mars_sky_decor_50
+  - first:
+      213: 7288096577690404941
+    second: mars_sky_decor_51
+  - first:
+      213: 5630910441791516174
+    second: mars_sky_decor_52
+  - first:
+      213: 848556142232986630
+    second: mars_sky_decor_53
+  - first:
+      213: -826199198447179777
+    second: mars_sky_decor_54
+  - first:
+      213: -7476213091572563972
+    second: mars_sky_decor_55
+  - first:
+      213: -807151349204942009
+    second: mars_sky_decor_56
+  - first:
+      213: -1710411753232868707
+    second: mars_sky_decor_57
+  - first:
+      213: -4134381679942154838
+    second: mars_sky_decor_58
+  - first:
+      213: -6745674940906002277
+    second: mars_sky_decor_59
+  - first:
+      213: -7285049911054121208
+    second: mars_sky_decor_60
+  - first:
+      213: -5276094087465447504
+    second: mars_sky_decor_61
+  - first:
+      213: -696562248501480072
+    second: mars_sky_decor_62
+  - first:
+      213: -1088610088383388662
+    second: mars_sky_decor_63
+  - first:
+      213: -8992701650574604758
+    second: mars_sky_decor_64
+  - first:
+      213: 4632555545081378341
+    second: mars_sky_decor_65
+  - first:
+      213: -4199643412522373886
+    second: mars_sky_decor_66
+  - first:
+      213: 1195802158522899262
+    second: mars_sky_decor_67
+  - first:
+      213: -8746861173872014340
+    second: mars_sky_decor_68
+  - first:
+      213: 2955465549958360184
+    second: mars_sky_decor_69
+  - first:
+      213: -676408787142244276
+    second: mars_sky_decor_70
+  - first:
+      213: -224572463219692708
+    second: mars_sky_decor_71
+  - first:
+      213: 2976643480438685769
+    second: mars_sky_decor_72
+  - first:
+      213: -243817519642934652
+    second: mars_sky_decor_73
+  - first:
+      213: -8690152646204131499
+    second: mars_sky_decor_74
+  - first:
+      213: 6126891194191687245
+    second: mars_sky_decor_75
+  - first:
+      213: -2952721604019422177
+    second: mars_sky_decor_76
+  - first:
+      213: -5585462222284673396
+    second: mars_sky_decor_77
+  - first:
+      213: 483032983977488315
+    second: mars_sky_decor_78
+  - first:
+      213: -4515431990075409138
+    second: mars_sky_decor_79
+  - first:
+      213: 7806558852677952605
+    second: mars_sky_decor_80
+  - first:
+      213: -2513553723969744294
+    second: mars_sky_decor_81
+  - first:
+      213: 6653038363880965004
+    second: mars_sky_decor_82
+  - first:
+      213: -1345234387617569797
+    second: mars_sky_decor_83
+  - first:
+      213: 772188700114540235
+    second: mars_sky_decor_84
+  - first:
+      213: -8741253709875621288
+    second: mars_sky_decor_85
+  - first:
+      213: 8646329797924993661
+    second: mars_sky_decor_86
+  - first:
+      213: 3848224872741947858
+    second: mars_sky_decor_87
+  - first:
+      213: 103209210147748701
+    second: mars_sky_decor_88
+  - first:
+      213: 3380507385174743122
+    second: mars_sky_decor_89
+  - first:
+      213: 8438944577470527441
+    second: mars_sky_decor_90
+  - first:
+      213: -8653359100962126651
+    second: mars_sky_decor_91
+  - first:
+      213: 3974393511391321221
+    second: mars_sky_decor_92
+  - first:
+      213: -8214560695614885169
+    second: mars_sky_decor_93
+  - first:
+      213: -8344472499378732157
+    second: mars_sky_decor_94
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mars_sky_decor_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 327
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acdf62970798ec0d0800000000000000
+      internalID: -3400629552456204854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_1
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 327
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b39191f9f8e904e0800000000000000
+      internalID: -2014823198074235984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_2
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 327
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420c17ab9ec073ad0800000000000000
+      internalID: -2722693251727245276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_3
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 327
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193b5a2651c18e9e0800000000000000
+      internalID: -1591991590100552815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_4
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 327
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7bc0926ae4f0d830800000000000000
+      internalID: 4094041348792961919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_5
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 327
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0501ad00e530ff0800000000000000
+      internalID: -71109811356282707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_6
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 327
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588c9b02aa3ee0c10800000000000000
+      internalID: 2021803602568923269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_7
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 327
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6086e4c26aa55220800000000000000
+      internalID: 2474070911496913004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_8
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 327
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816fe480caaafa950800000000000000
+      internalID: 6462571646150440472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_9
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 327
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e02a8f841600d3e0800000000000000
+      internalID: -2031116746566786841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_10
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 327
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d549c2543b989b940800000000000000
+      internalID: 5312428638512911453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_11
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 327
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb6428baf38b65b0800000000000000
+      internalID: -5374056617482097716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_12
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 281
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8390614c51685150800000000000000
+      internalID: 5861541963884434316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_13
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 281
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91f1576df7cc44e0800000000000000
+      internalID: -1996000643657895526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_14
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 281
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d4d93df46fd1450800000000000000
+      internalID: 6061271496223706501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_15
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 281
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4bfdedcbb036f4b0800000000000000
+      internalID: -5407080719439758513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_16
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 281
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142197d3698512340800000000000000
+      internalID: 4837244877072306753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_17
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 281
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e59cb6b2e0fa1aa0800000000000000
+      internalID: -6189369881348237852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_18
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 281
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19ee9c9dbaf63f80800000000000000
+      internalID: -8127032785260058338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_19
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 281
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b21a60863f87150800000000000000
+      internalID: 5870709742390815544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_20
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 281
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f8914835785f8f0800000000000000
+      internalID: -507350590241009808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_21
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 281
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0295bd6923970b0800000000000000
+      internalID: -5730493427345710853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_22
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 281
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6e91f449f0cc830800000000000000
+      internalID: 4092663291029612268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_23
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 281
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c433cdf6f2c8f10800000000000000
+      internalID: 2273244069397482606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_24
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 233
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5dadcf03e0e6530800000000000000
+      internalID: 3850030335011771817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_25
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 233
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff77f906b70c8a70800000000000000
+      internalID: 8830441447799357436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_26
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 233
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6786f776f2c50f0800000000000000
+      internalID: -1126973685183777082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_27
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 233
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618c9e713b865f270800000000000000
+      internalID: 8283642208027527190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_28
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 233
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c31adc1286971b60800000000000000
+      internalID: 7716801972096603080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_29
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 233
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935bc5757ac288ce0800000000000000
+      internalID: -1402822186689055431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_30
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 233
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006e83e3c17b96660800000000000000
+      internalID: 7379630796354151936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_31
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 233
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6a71c44f8c77e90800000000000000
+      internalID: -7027927741914175770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_32
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 233
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c946a7543dd90f0800000000000000
+      internalID: -1108497637903655852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_33
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 233
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9629b478d015150800000000000000
+      internalID: 5859479464925358538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_34
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 233
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9759fe14dd53ac6a0800000000000000
+      internalID: -6428266293707696775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_35
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 233
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ba24111355b1720800000000000000
+      internalID: 2817939661081717572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_36
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 189
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e65ed6f8846e80e90800000000000000
+      internalID: -7059139216584874642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_37
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 189
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88774f8b44570430800000000000000
+      internalID: 3749057898312333454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_38
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 189
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6446c8b6e25a98830800000000000000
+      internalID: 4073968956724765766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_39
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 189
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f351763529266d0800000000000000
+      internalID: -2998673514965942437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_40
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 189
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35728814acdd5230800000000000000
+      internalID: 3629299472074437946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_41
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 189
+        width: 37
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef1adb36978be87e0800000000000000
+      internalID: -1761267572751359490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_42
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 189
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a03c7891223f330800000000000000
+      internalID: 3743373208322247264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_43
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 189
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af5135e883792310800000000000000
+      internalID: 1380761792563732388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_44
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 189
+        width: 37
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853a30647d9b5a650800000000000000
+      internalID: 6243600792662811480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_45
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 189
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1fd7702255906f0800000000000000
+      internalID: -717949060945940003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_46
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 189
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be526cadfd680a50800000000000000
+      internalID: 6487556199513480886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_47
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 189
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03fc3359253a64a00800000000000000
+      internalID: 740458763834871600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_48
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 141
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544437ac4caa2d6d0800000000000000
+      internalID: -2967121442296871867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_49
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 141
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8658d7574d91ca80800000000000000
+      internalID: -8448298496228305267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_50
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 141
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92aeacdd8f148fd00800000000000000
+      internalID: 1006627053846063657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_51
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 141
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d480af13935842560800000000000000
+      internalID: 7288096577690404941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_52
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 140
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e65058633052e40800000000000000
+      internalID: 5630910441791516174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_53
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 140
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604e5c5c05da6cb00800000000000000
+      internalID: 848556142232986630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_54
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 140
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7e7d6d430c884f0800000000000000
+      internalID: -826199198447179777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_55
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 147
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff31bbcdc72f3890800000000000000
+      internalID: -7476213091572563972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_56
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 141
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74389a6df1c6cc4f0800000000000000
+      internalID: -807151349204942009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_57
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 141
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ad6e492956348e0800000000000000
+      internalID: -1710411753232868707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_58
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 142
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa54a2954c9bf96c0800000000000000
+      internalID: -4134381679942154838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_59
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 144
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b982b01a16c8262a0800000000000000
+      internalID: -6745674940906002277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_60
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 98
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807c0a824bd46ea90800000000000000
+      internalID: -7285049911054121208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_61
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 96
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf4513a16c87c6b0800000000000000
+      internalID: -5276094087465447504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_62
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 96
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8753f1653505556f0800000000000000
+      internalID: -696562248501480072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_63
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 99
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04600f64ea74e0f0800000000000000
+      internalID: -1088610088383388662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_64
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 97
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a268e628e71833380800000000000000
+      internalID: -8992701650574604758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_65
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 96
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52677d259b42a4040800000000000000
+      internalID: 4632555545081378341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_66
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 98
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d6b45219ed7b5c0800000000000000
+      internalID: -4199643412522373886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_67
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 96
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b17604ab7589010800000000000000
+      internalID: 1195802158522899262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_68
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 97
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfbc3bfea18ec9680800000000000000
+      internalID: -8746861173872014340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_69
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 97
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c2c2b424ce30920800000000000000
+      internalID: 2955465549958360184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_70
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 97
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c480f67bac9ec96f0800000000000000
+      internalID: -676408787142244276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_71
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 98
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ba477d88822ecf0800000000000000
+      internalID: -224572463219692708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_72
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 53
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940c78a79792f4920800000000000000
+      internalID: 2976643480438685769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_73
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 53
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4828aa7f149cd9cf0800000000000000
+      internalID: -243817519642934652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_74
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 53
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557f41fe530666780800000000000000
+      internalID: -8690152646204131499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_75
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 52
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ea3475417170550800000000000000
+      internalID: 6126891194191687245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_76
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 54
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1cfcc76853d507d0800000000000000
+      internalID: -2952721604019422177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_77
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 53
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8eab5ea3b37c72b0800000000000000
+      internalID: -5585462222284673396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_78
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 54
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf66c090f314b600800000000000000
+      internalID: 483032983977488315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_79
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 52
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0dbe106786f551c0800000000000000
+      internalID: -4515431990075409138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_80
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 52
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54ec046ae7765c60800000000000000
+      internalID: 7806558852677952605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_81
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 54
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a525ce694301e1dd0800000000000000
+      internalID: -2513553723969744294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_82
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 53
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83cb248427545c50800000000000000
+      internalID: 6653038363880965004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_83
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 53
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf32a6aa374c45de0800000000000000
+      internalID: -1345234387617569797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_84
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 10
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6d5e1188d57ba00800000000000000
+      internalID: 772188700114540235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_85
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 10
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8525c436014d0b680800000000000000
+      internalID: -8741253709875621288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_86
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 9
+        width: 31
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ab138142fedf770800000000000000
+      internalID: 8646329797924993661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_87
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 8
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d94b9b0224a76530800000000000000
+      internalID: 3848224872741947858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_88
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 9
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5bb764da3cae6100800000000000000
+      internalID: 103209210147748701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_89
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 8
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258dced5e89f9ee20800000000000000
+      internalID: 3380507385174743122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_90
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 8
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7f65bb1672d1570800000000000000
+      internalID: 8438944577470527441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_91
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 9
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c44241ceb719e780800000000000000
+      internalID: -8653359100962126651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_92
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 9
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58cd81467d1e72730800000000000000
+      internalID: 3974393511391321221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_93
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 9
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc23df7e194000e80800000000000000
+      internalID: -8214560695614885169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mars_sky_decor_94
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 10
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383c384097a723c80800000000000000
+      internalID: -8344472499378732157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mars_sky_decor_0: -3400629552456204854
+      mars_sky_decor_1: -2014823198074235984
+      mars_sky_decor_10: 5312428638512911453
+      mars_sky_decor_11: -5374056617482097716
+      mars_sky_decor_12: 5861541963884434316
+      mars_sky_decor_13: -1996000643657895526
+      mars_sky_decor_14: 6061271496223706501
+      mars_sky_decor_15: -5407080719439758513
+      mars_sky_decor_16: 4837244877072306753
+      mars_sky_decor_17: -6189369881348237852
+      mars_sky_decor_18: -8127032785260058338
+      mars_sky_decor_19: 5870709742390815544
+      mars_sky_decor_2: -2722693251727245276
+      mars_sky_decor_20: -507350590241009808
+      mars_sky_decor_21: -5730493427345710853
+      mars_sky_decor_22: 4092663291029612268
+      mars_sky_decor_23: 2273244069397482606
+      mars_sky_decor_24: 3850030335011771817
+      mars_sky_decor_25: 8830441447799357436
+      mars_sky_decor_26: -1126973685183777082
+      mars_sky_decor_27: 8283642208027527190
+      mars_sky_decor_28: 7716801972096603080
+      mars_sky_decor_29: -1402822186689055431
+      mars_sky_decor_3: -1591991590100552815
+      mars_sky_decor_30: 7379630796354151936
+      mars_sky_decor_31: -7027927741914175770
+      mars_sky_decor_32: -1108497637903655852
+      mars_sky_decor_33: 5859479464925358538
+      mars_sky_decor_34: -6428266293707696775
+      mars_sky_decor_35: 2817939661081717572
+      mars_sky_decor_36: -7059139216584874642
+      mars_sky_decor_37: 3749057898312333454
+      mars_sky_decor_38: 4073968956724765766
+      mars_sky_decor_39: -2998673514965942437
+      mars_sky_decor_4: 4094041348792961919
+      mars_sky_decor_40: 3629299472074437946
+      mars_sky_decor_41: -1761267572751359490
+      mars_sky_decor_42: 3743373208322247264
+      mars_sky_decor_43: 1380761792563732388
+      mars_sky_decor_44: 6243600792662811480
+      mars_sky_decor_45: -717949060945940003
+      mars_sky_decor_46: 6487556199513480886
+      mars_sky_decor_47: 740458763834871600
+      mars_sky_decor_48: -2967121442296871867
+      mars_sky_decor_49: -8448298496228305267
+      mars_sky_decor_5: -71109811356282707
+      mars_sky_decor_50: 1006627053846063657
+      mars_sky_decor_51: 7288096577690404941
+      mars_sky_decor_52: 5630910441791516174
+      mars_sky_decor_53: 848556142232986630
+      mars_sky_decor_54: -826199198447179777
+      mars_sky_decor_55: -7476213091572563972
+      mars_sky_decor_56: -807151349204942009
+      mars_sky_decor_57: -1710411753232868707
+      mars_sky_decor_58: -4134381679942154838
+      mars_sky_decor_59: -6745674940906002277
+      mars_sky_decor_6: 2021803602568923269
+      mars_sky_decor_60: -7285049911054121208
+      mars_sky_decor_61: -5276094087465447504
+      mars_sky_decor_62: -696562248501480072
+      mars_sky_decor_63: -1088610088383388662
+      mars_sky_decor_64: -8992701650574604758
+      mars_sky_decor_65: 4632555545081378341
+      mars_sky_decor_66: -4199643412522373886
+      mars_sky_decor_67: 1195802158522899262
+      mars_sky_decor_68: -8746861173872014340
+      mars_sky_decor_69: 2955465549958360184
+      mars_sky_decor_7: 2474070911496913004
+      mars_sky_decor_70: -676408787142244276
+      mars_sky_decor_71: -224572463219692708
+      mars_sky_decor_72: 2976643480438685769
+      mars_sky_decor_73: -243817519642934652
+      mars_sky_decor_74: -8690152646204131499
+      mars_sky_decor_75: 6126891194191687245
+      mars_sky_decor_76: -2952721604019422177
+      mars_sky_decor_77: -5585462222284673396
+      mars_sky_decor_78: 483032983977488315
+      mars_sky_decor_79: -4515431990075409138
+      mars_sky_decor_8: 6462571646150440472
+      mars_sky_decor_80: 7806558852677952605
+      mars_sky_decor_81: -2513553723969744294
+      mars_sky_decor_82: 6653038363880965004
+      mars_sky_decor_83: -1345234387617569797
+      mars_sky_decor_84: 772188700114540235
+      mars_sky_decor_85: -8741253709875621288
+      mars_sky_decor_86: 8646329797924993661
+      mars_sky_decor_87: 3848224872741947858
+      mars_sky_decor_88: 103209210147748701
+      mars_sky_decor_89: 3380507385174743122
+      mars_sky_decor_9: -2031116746566786841
+      mars_sky_decor_90: 8438944577470527441
+      mars_sky_decor_91: -8653359100962126651
+      mars_sky_decor_92: 3974393511391321221
+      mars_sky_decor_93: -8214560695614885169
+      mars_sky_decor_94: -8344472499378732157
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
