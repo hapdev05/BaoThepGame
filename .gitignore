@@ -13,6 +13,10 @@
 /Assets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db
 /Assets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db.meta
 
+# TextMesh Pro essentials (not used by the game; Unity re-imports them on demand)
+/Assets/TextMesh Pro/
+/Assets/TextMesh Pro.meta
+
 # IDE / generated project files
 .vs/
 .vscode/
